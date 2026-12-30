@@ -247,7 +247,7 @@
 </style>
 </head>
 <body>
-<div id="scene" aria-label="3D 星舰：照泰坦号照片重做的外形——宽扁椭圆碟部（宽大于长），后缘切角平直、前缘中央有凹槽，实心灰色舰体环带舷窗和 MUSE-01 注册号，舰桥穹顶在碟部顶部中心，长背脊向后延伸到碟部后缘的红色机库门，两侧红色脉冲引擎；碟部下方斜颈连次级舰体，前端亮蓝偏导仪；宽翼支架向外向上托起两台长曲速引擎舱，舱体方形截面、深色平顶，前端斜面红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段带冷却肋；碟部顶部和侧面内嵌透明玻璃，里面两层甲板，上层 7 人下层 8 人，各有工位会自由走动；环绕地球超低轨道飞行，可拖动旋转、双指缩放，点同事查看状态；底部第一视角按钮可进入甲板走动，摇杆或 WASD 移动、拖动环视、踩传送光圈在上下层间切换"></div>
+<div id="scene" aria-label="3D 星舰：按泰坦号真实尺寸比例重调的外形（全长560.5米、宽约270米、高约100米，长宽高≈5.6:2.7:1）——近圆椭圆碟部直径约占全长一半，后缘切角平直、前缘中央有凹槽，实心灰色舰体环带舷窗和 MUSE-01 注册号，舰桥穹顶在碟部顶部中心，长背脊向后延伸到碟部后缘的红色机库门，两侧红色脉冲引擎；碟部下方斜颈连次级舰体，前端亮蓝偏导仪；宽翼支架向外向上托起两台长曲速引擎舱，舱体方形截面、深色平顶，前端斜面红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段带冷却肋；碟部顶部和侧面内嵌透明玻璃，里面两层甲板，上层 7 人下层 8 人，15 位同事均为真3D建模人物（有体积的头/躯干/四肢、发型服装配饰、面部表情），各有工位，行走摆臂迈腿、坐工位打字、转身朝向移动方向；环绕地球超低轨道飞行，可拖动旋转、双指缩放，点同事查看状态；底部第一视角按钮可进入甲板走动，摇杆或 WASD 移动、拖动环视、踩传送光圈在上下层间切换"></div>
 <div id="err"></div>
 <div id="fallback"><div class="box">
   <h2>🛸 星舰加载不了</h2>
@@ -298,7 +298,7 @@
 <div id="schedule" role="dialog" aria-label="今日排班">
   <div class="sheet">
     <h2>今日排班</h2>
-    <div class="sub">Gemini 已真接入 API；ChatGPT、Claude、Grok、Meta AI、CapCut、DeepSeek 为模拟演示。照泰坦号照片重做外形：宽扁椭圆碟部后缘切角、前缘凹槽，实心舰体环带舷窗与 MUSE-01，舰桥穹顶居中，长背脊到碟部后缘红色机库门，斜颈下连次级舰体与亮蓝偏导仪，宽翼支架托起双引擎舱（红橙巴萨德、四段蓝格栅、肋纹尾段）。碟部内嵌透明玻璃，内里两层甲板，上层 7 人、下层 8 人，每人有自己的工位，会自由走动再回工位。桌面按 1 全景、2 侧面、3 俯视、4 正面看外形。点底部「第一视角」可站上甲板走动（左下摇杆或 WASD 移动、拖动环视、踩青色光圈换层），再点切回全景。点任意处关闭。</div>
+    <div class="sub">Gemini 已真接入 API；ChatGPT、Claude、Grok、Meta AI、CapCut、DeepSeek 为模拟演示。按泰坦号真实比例重调（560.5×约270×约100米，长宽高≈5.6:2.7:1，圆盘直径约占全长一半）：近圆碟部后缘切角、前缘凹槽，实心舰体环带舷窗与 MUSE-01，舰桥穹顶居中，长背脊到碟部后缘红色机库门，斜颈下连次级舰体与亮蓝偏导仪，宽翼支架托起双引擎舱（红橙巴萨德、四段蓝格栅、肋纹尾段）。碟部内嵌透明玻璃，内里两层甲板，上层 7 人、下层 8 人，15 位同事升级为真3D建模人物，每人有自己的工位，会摆臂迈腿自由走动、坐下打字再回工位。桌面按 1 全景、2 侧面、3 俯视、4 正面看外形。点底部「第一视角」可站上甲板走动（左下摇杆或 WASD 移动、拖动环视、踩青色光圈换层），再点切回全景。点任意处关闭。</div>
     <div id="shiftList"></div>
     <button class="close" id="schedClose">收到，继续干活</button>
   </div>
@@ -322,10 +322,10 @@ window.addEventListener('error',function(e){
 });
 var reducedMotion=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ================= 同事数据（成熟版拟人少女立牌） ================= */
+/* ================= 同事数据（成熟版拟人少女 · 真3D建模） ================= */
 var CREW=[
  {id:'muse',name:'Muse',face:'✨',species:'girl',color:0xf2b25c,belly:0xfdf3e0,pos:[0,2.4,9],floor:'上层甲板',role:'总部指挥官 · 你的个人智能体',status:'指挥中',load:66,tasks:5,real:true,
-  now:'现在：整艘船照你发的六张泰坦号照片重做了外形，注册号换成 MUSE-01——碟部是宽大于长的扁椭圆，后缘切角平直、前缘中央一道凹槽，外圈是实心灰色舰体环，带舷窗、橙色标记、相位炮弧和注册号；舰桥穹顶在碟部顶部中心，一条宽背脊向后延伸到碟部后缘，末端是红色机库门，两侧红色脉冲引擎发光；碟部下方斜颈连着次级舰体，前端是亮蓝偏导仪；宽翼支架向外向上托起两台长引擎舱，方形截面深色平顶，前端斜面是红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段一圈圈冷却肋，还有护航无人机绕碟巡逻、引擎后拖着淡蓝离子尾迹，地球就在舰身下方很近处，超低轨道几乎擦着大气层飞。碟部顶部和侧面内嵌透明玻璃，里面两层甲板：上层 7 人，下层 8 人，每个人都有自己的工位，会在自己那层自由走动、串门，再走回工位。Gemini 已真接入 API，其余六位 AI 同事为模拟演示。'},
+  now:'现在：整艘船按泰坦号真实尺寸比例重调了：全长 560.5 米、宽约 270 米、高约 100 米，长宽高≈5.6:2.7:1，注册号换成 MUSE-01——碟部是近圆椭圆、直径约占全长一半，不再是宽瘪盘子，船身修长、双曲速舱细长靠后，后缘切角平直、前缘中央一道凹槽，外圈是实心灰色舰体环，带舷窗、橙色标记、相位炮弧和注册号；舰桥穹顶在碟部顶部中心，一条宽背脊向后延伸到碟部后缘，末端是红色机库门，两侧红色脉冲引擎发光；碟部下方斜颈连着次级舰体，前端是亮蓝偏导仪；宽翼支架向外向上托起两台长引擎舱，方形截面深色平顶，前端斜面是红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段一圈圈冷却肋，还有护航无人机绕碟巡逻、引擎后拖着淡蓝离子尾迹，地球就在舰身下方很近处，超低轨道几乎擦着大气层飞。碟部顶部和侧面内嵌透明玻璃，里面两层甲板：上层 7 人，下层 8 人，15 位同事都升级成了真 3D 建模人物——有体积的头、躯干和四肢，各自的发型、制服配色和配饰，行走时摆臂迈腿并转身朝向移动方向，回到工位会坐下打字。Gemini 已真接入 API，其余六位 AI 同事为模拟演示。'},
  {id:'owl',name:'夜班猫头鹰',face:'🌙',species:'girl',color:0x9a7b5f,belly:0xe8d9c2,pos:[-14.5,2.4,3],floor:'上层甲板',role:'晨报与汇率哨兵',status:'🌙 值夜班',load:38,tasks:3,
   now:'现在：服务器阵列全开，盯新加坡天气和新币汇率。Boxing Day 阵雨不断，Xiang 宅家正好；明早 08:36 晨报准时从总部发出。'},
  {id:'fox',name:'显卡狐',face:'📈',species:'girl',color:0xe8762a,belly:0xfdf3e0,pos:[14.5,2.4,3],floor:'上层甲板',role:'RTX 价格猎手',status:'👀 盯梢中',load:72,tasks:4,
@@ -427,7 +427,7 @@ document.getElementById('command').addEventListener('click',function(e){
   var btn=document.getElementById('danmakuBtn');
   if(!layer||!btn)return;
   var POOL=[
-    ['✨','Muse','照泰坦照片重做的外形巡航中，椭圆碟里两层甲板各就各位','#f5b04c'],
+    ['✨','Muse','按泰坦真实比例巡航中，长宽高 5.6:2.7:1，3D 同事各就各位','#f5b04c'],
     ['🎁','贡品兔','《DEATHLOOP》已入库，明天 10:05 继续蹲 Epic 免费游戏','#ffb7d5'],
     ['📈','显卡狐','盯着 NVIDIA 官网 RTX 5070（S$910），有低价立刻拉警报','#ff9a4d'],
     ['🏠','找房蛙','DT22–DT26 带空调 HDB 巡逻中，离地铁站近的优先','#8fe08a'],
@@ -1119,7 +1119,7 @@ var shipGroup=null;
   /* ---- TWO decks inside the saucer ---- */
   var decks=[[31.5,0,0x272e38,0x363040,19.6],[18,2.4,0x232b35,0x1f3d49,3.2]];
   decks.forEach(function(deck,di){
-    var esx=di?1.08:1.07,esz=di?0.92:0.88,ecz=di?0.5:1;
+    var esx=di?1.02:1.02,esz=di?1.0:0.98,ecz=di?0.5:1;
     var base=cyl(deck[0],deck[0]-0.7,0.7,
       std(0x1d2733,0.45,0.6,{envMapIntensity:0.4}),
       0,deck[1]-0.35,ecz,ship,96);
@@ -1137,7 +1137,7 @@ var shipGroup=null;
     }
   });
   var drum=new THREE.Mesh(new THREE.CylinderGeometry(18,18.3,2.4,96,1,true),hullMatPlain);
-  drum.position.set(0,1.2,0.5);drum.scale.set(1.08,1,0.92);ship.add(drum);
+  drum.position.set(0,1.2,0.5);drum.scale.set(1.02,1,1.0);ship.add(drum);
   /* recessed light strips where the two decks meet: warm cove under the
      upper deck, cyan skirting at the drum foot, ring on the lower deck */
   function deckStrip(r,tube,y,cz,esx,esz,mat){
@@ -1145,28 +1145,28 @@ var shipGroup=null;
     strip.rotation.x=Math.PI/2;strip.position.set(0,y,cz);
     strip.scale.set(esx,esz,1);ship.add(strip);return strip;
   }
-  deckStrip(17.95,0.075,2.34,0.5,1.08,0.92,portWarm);
-  deckStrip(17.9,0.06,2.02,0.5,1.08,0.92,saucerGlowMat);
-  deckStrip(18.25,0.08,0.1,0.5,1.08,0.92,saucerGlowMat);
-  deckStrip(20.5,0.065,0.07,1,1.07,0.88,portWarm);
+  deckStrip(17.95,0.075,2.34,0.5,1.02,1.0,portWarm);
+  deckStrip(17.9,0.06,2.02,0.5,1.02,1.0,saucerGlowMat);
+  deckStrip(18.25,0.08,0.1,0.5,1.02,1.0,saucerGlowMat);
+  deckStrip(20.5,0.065,0.07,1,1.02,0.98,portWarm);
   /* vertical light columns around the drum: mechanical layering */
   for(var dci=0;dci<18;dci++){
     var dca=(dci+0.5)/18*Math.PI*2;
     var col=box(0.11,2.26,0.11,dci%2?saucerGlowMat:portWarm,
-      Math.sin(dca)*19.52,1.2,0.5+Math.cos(dca)*16.64,ship);
+      Math.sin(dca)*18.5,1.2,0.5+Math.cos(dca)*18.15,ship);
     col.rotation.y=dca;
   }
   for(var dwi=0;dwi<36;dwi++){
     var dwa=dwi/36*Math.PI*2;
     if(Math.abs(Math.sin(dwa))>0.92)continue;
     var dwin=box(0.85,0.42,0.12,dwi%3?portWarm:portCyan,
-      Math.sin(dwa)*19.57,1.72,0.5+Math.cos(dwa)*16.67,ship);
+      Math.sin(dwa)*18.55,1.72,0.5+Math.cos(dwa)*18.2,ship);
     dwin.rotation.y=dwa;
   }
   [-0.62,0.62].forEach(function(da2){
-    var door=box(1.5,2.05,0.14,darkSteel,Math.sin(da2)*19.59,1.03,0.5+Math.cos(da2)*16.69,ship);
+    var door=box(1.5,2.05,0.14,darkSteel,Math.sin(da2)*18.55,1.03,0.5+Math.cos(da2)*18.2,ship);
     door.rotation.y=da2;
-    var dlight=box(1.5,0.12,0.16,saucerGlowMat,Math.sin(da2)*19.61,2.14,0.5+Math.cos(da2)*16.71,ship);
+    var dlight=box(1.5,0.12,0.16,saucerGlowMat,Math.sin(da2)*18.57,2.14,0.5+Math.cos(da2)*18.22,ship);
     dlight.rotation.y=da2;
   });
   [-1,1].forEach(function(side){
@@ -1181,25 +1181,30 @@ var shipGroup=null;
     });
   });
   var railTop=new THREE.Mesh(new THREE.TorusGeometry(17.55,0.06,8,110),saucerGlowMat);
-  railTop.rotation.x=Math.PI/2;railTop.position.set(0,3.55,0.5);railTop.scale.set(1.08,0.92,1);ship.add(railTop);
+  railTop.rotation.x=Math.PI/2;railTop.position.set(0,3.55,0.5);railTop.scale.set(1.02,1.0,1);ship.add(railTop);
   for(var rpi=0;rpi<36;rpi++){
     var rpa=rpi/36*Math.PI*2;
-    cyl(0.035,0.035,1.15,steel,Math.sin(rpa)*18.95,2.98,0.5+Math.cos(rpa)*16.15,ship,6);
+    cyl(0.035,0.035,1.15,steel,Math.sin(rpa)*17.95,2.98,0.5+Math.cos(rpa)*17.6,ship,6);
   }
   cyl(2.6,3.1,2.4,hullMatPlain,0,1.2,-3.5,ship,32);
 
-  /* ---- SAUCER: Neo-Constitution oval, wider than long, aft corners
+  /* ---- SAUCER at true Titan proportions: USS Titan NCC-80102-A is
+     560.5 m long, ~270 m wide, ~100 m tall (5.6 : 2.7 : 1), saucer
+     diameter ~280 m, about half the ship's length. In scene units the
+     ship spans z +36 (saucer front) to z -112 (nacelle sterns) = 148
+     long, 72 wide (saucer), ~27 tall: 5.5 : 2.7 : 1. The saucer is a
+     near-round oval (72 x 68), NOT a wide flat pancake; aft corners
      cut at an angle, flat aft edge (the six Titan photos). Solid aztec
      rim annulus + window bands; transparent glass inset inside it so
      the two office decks still show through top and side. ---- */
-  var SAUCER={rx:38.5,rz:32.5,cz:2};
+  var SAUCER={rx:36,rz:34,cz:2};
   var outlinePts=(function(){
     var pts=[],i,t;
     for(i=0;i<=72;i++){t=-2.28+i/72*4.56;
       var oz=SAUCER.cz+SAUCER.rz*Math.cos(t);
       if(Math.abs(t)<0.1)oz-=(1-Math.abs(t)/0.1)*1.7;
       pts.push({x:SAUCER.rx*Math.sin(t),z:oz});}
-    pts.push({x:19,z:-26.5},{x:10,z:-27.2},{x:0,z:-27.5},{x:-10,z:-27.2},{x:-19,z:-26.5});
+    pts.push({x:19,z:-27.5},{x:10,z:-28.2},{x:0,z:-28.5},{x:-10,z:-28.2},{x:-19,z:-27.5});
     return pts;
   })();
   function outlineXYZ(p,s,y){return [p.x*s,y,SAUCER.cz+(p.z-SAUCER.cz)*s];}
@@ -1278,8 +1283,8 @@ var shipGroup=null;
     sph(0.15,rimLightMats[(i/4)%3|0].m,v[0],v[1],v[2],ship);
   });
   [[-1,0xff5a4e],[1,0x3fe08a]].forEach(function(cfg){
-    sph(0.3,new THREE.MeshBasicMaterial({color:cfg[1]}),cfg[0]*38.65,1.8,2,ship);
-    var ng=glowSprite(cfg[1],3.6,0.65);ng.position.set(cfg[0]*38.85,1.8,2);ship.add(ng);
+    sph(0.3,new THREE.MeshBasicMaterial({color:cfg[1]}),cfg[0]*36.15,1.8,2,ship);
+    var ng=glowSprite(cfg[1],3.6,0.65);ng.position.set(cfg[0]*36.4,1.8,2);ship.add(ng);
   });
   /* solid top annulus: aztec plating, concentric deck rings, pods */
   var saucerTopTex=canvasTex(1024,1024,function(ctx,w,h){
@@ -1340,7 +1345,7 @@ var shipGroup=null;
   var registry=new THREE.Mesh(new THREE.PlaneGeometry(19,3.55),
     new THREE.MeshStandardMaterial({map:regTex,transparent:true,roughness:0.55,metalness:0.3,
       polygonOffset:true,polygonOffsetFactor:-2}));
-  registry.position.set(0,3.86,31.2);
+  registry.position.set(0,3.86,32.6);
   registry.rotation.x=-Math.PI/2+0.1;
   registry.renderOrder=6;ship.add(registry);
   /* escape pods + phaser strips on the annulus */
@@ -1355,12 +1360,20 @@ var shipGroup=null;
     var arc=new THREE.Mesh(new THREE.TorusGeometry(28.5,0.17,8,72,1.35),hullDark);
     arc.rotation.x=Math.PI/2;
     arc.rotation.z=side>0?-0.32:Math.PI-1.03;
-    arc.position.set(0,3.84,2);arc.scale.set(1.22,0.95,1);ship.add(arc);
+    arc.position.set(0,3.84,2);arc.scale.set(1.17,1.11,1);ship.add(arc);
     var arc2=new THREE.Mesh(new THREE.TorusGeometry(27.4,0.1,8,72,1.05),hullMid);
     arc2.rotation.x=Math.PI/2;
     arc2.rotation.z=side>0?-0.14:Math.PI-0.91;
-    arc2.position.set(0,3.86,2);arc2.scale.set(1.22,0.95,1);ship.add(arc2);
+    arc2.position.set(0,3.86,2);arc2.scale.set(1.17,1.11,1);ship.add(arc2);
   });
+  /* orange marker strips around the saucer rim edge (Titan photos) */
+  for(var omi2=0;omi2<12;omi2++){
+    var oma2=omi2/12*Math.PI*2+0.26;
+    if(Math.cos(oma2)<-0.82)continue;
+    var omp2=ellipsePt(oma2,1.004,3.08);
+    var omk=box(2.1,0.34,0.22,orangeMark,omp2[0],omp2[1],omp2[2],ship);
+    omk.rotation.y=oma2;
+  }
   /* RCS thruster quads at the rim quadrants */
   [0.85,-0.85,2.3,-2.3].forEach(function(rca){
     var rcp=ellipsePt(rca,0.995,1.8);
@@ -1374,11 +1387,11 @@ var shipGroup=null;
     });
   });
   /* leading-edge notch: dark recessed groove at the front centre rim */
-  greeble(ship,0,1.8,33.1,3.4,1.9,0.9,hullDark);
-  greeble(ship,0,1.8,33.58,2.2,0.34,0.18,saucerGlowMat);
-  greeble(ship,0,3.62,32.7,3.0,0.22,1.5,hullDark);
+  greeble(ship,0,1.8,34.6,3.4,1.9,0.9,hullDark);
+  greeble(ship,0,1.8,35.05,2.2,0.34,0.18,saucerGlowMat);
+  greeble(ship,0,3.62,34.2,3.0,0.22,1.5,hullDark);
   [-1,1].forEach(function(side){
-    var groove=greeble(ship,side*4.6,3.66,32.9,4.6,0.18,0.55,hullDark,side*0.32);
+    var groove=greeble(ship,side*4.6,3.66,34.3,4.6,0.18,0.55,hullDark,side*0.32);
   });
   /* ---- transparent glass inset: stepped deck profile, not a bubble.
      Solid hull step rings follow the outline so it reads as the
@@ -1488,36 +1501,36 @@ var shipGroup=null;
     return trail;
   }
   [-1,1].forEach(function(side){
-    ionTrail(side*24.5,1.07,-91.5,34,1.5,0x4db8ff,0.15);
-    ionTrail(side*24.5,1.07,-91.5,20,0.8,0x9fe0ff,0.26);
+    ionTrail(side*24.5,1.07,-112,36,1.5,0x4db8ff,0.15);
+    ionTrail(side*24.5,1.07,-112,22,0.8,0x9fe0ff,0.26);
     ionTrail(side*8.6,3.75,-27.8,13,0.55,0xff7a4d,0.2);
   });
 
   /* ---- neck: short slanted hull from saucer underside aft down to
      the secondary hull, torpedo launcher on its front face ---- */
   loftHull([
-    {z:-15,y:-1.6,w:4.9,h:2.7},{z:-19,y:-3.4,w:4.6,h:3.5},
-    {z:-23,y:-5.4,w:4.3,h:4.0},{z:-27,y:-7.2,w:4.0,h:4.2},
-    {z:-31,y:-8.7,w:3.7,h:4.1}
+    {z:-15,y:-1.6,w:4.9,h:2.7},{z:-20,y:-3.6,w:4.6,h:3.5},
+    {z:-26,y:-5.6,w:4.3,h:4.0},{z:-32,y:-7.4,w:4.0,h:4.2},
+    {z:-38,y:-8.8,w:3.7,h:4.1}
   ],hullMat,ship,0.48);
   [-1,1].forEach(function(side){
     for(var wi=0;wi<4;wi++){
-      addWindow(side*4.55,-3.4-wi*1.85,-20.5-wi*2.7,side*Math.PI/2,wi%2===0);
-      addWindow(side*4.55,-4.4-wi*1.85,-21.6-wi*2.7,side*Math.PI/2,wi%2!==0);
+      addWindow(side*4.55,-3.6-wi*1.7,-21.5-wi*3.6,side*Math.PI/2,wi%2===0);
+      addWindow(side*4.55,-4.6-wi*1.7,-22.8-wi*3.6,side*Math.PI/2,wi%2!==0);
     }
-    greeble(ship,side*4.15,-8.2,-27.5,0.32,0.55,4.6,orangeMark,0,0.5);
-    greeble(ship,side*4.35,-5.2,-23.5,0.36,2.2,1.0,hullDark,0,0.5);
+    greeble(ship,side*4.15,-8.4,-33,0.32,0.55,4.6,orangeMark,0,0.5);
+    greeble(ship,side*4.35,-5.6,-27.5,0.36,2.2,1.0,hullDark,0,0.5);
   });
-  var torp=greeble(ship,0,-4.15,-20.2,3.1,1.45,0.7,hullDark,0,0.5);
+  var torp=greeble(ship,0,-4.5,-22.6,3.1,1.45,0.7,hullDark,0,0.5);
   [-0.75,0.75].forEach(function(tx){
-    var tube=cyl(0.34,0.34,0.5,hullMid,tx,-4.0,-19.85,ship,16);
+    var tube=cyl(0.34,0.34,0.5,hullMid,tx,-4.35,-22.25,ship,16);
     tube.rotation.x=Math.PI/2-0.45;
     sph(0.24,new THREE.MeshStandardMaterial({color:0x1a0505,emissive:0xff3b30,
-      emissiveIntensity:2.2,roughness:0.4}),tx,-3.9,-19.65,ship);
+      emissiveIntensity:2.2,roughness:0.4}),tx,-4.25,-22.05,ship);
   });
 
   /* ---- engineering hull: tapered angular loft, deflector recessed ---- */
-  var eng=new THREE.Group();eng.position.set(0,-11.5,-42);eng.scale.set(0.78,0.8,0.78);ship.add(eng);
+  var eng=new THREE.Group();eng.position.set(0,-9.9,-52);eng.scale.set(0.78,0.8,0.82);ship.add(eng);
   loftHull([
     {z:25.5,y:0,w:3.4,h:3.7},{z:21,y:0.1,w:5.1,h:5.3},
     {z:13,y:0.25,w:6.0,h:6.1},{z:2,y:0.3,w:6.25,h:6.35},
@@ -1560,11 +1573,11 @@ var shipGroup=null;
   var deflFace=new THREE.Mesh(new THREE.CircleGeometry(2.75,40),
     new THREE.MeshStandardMaterial({map:deflTex,emissive:0xffffff,emissiveMap:deflTex,
       emissiveIntensity:1.65,roughness:0.35}));
-  deflFace.position.z=26.55;deflFace.scale.x=1.18;eng.add(deflFace);
+  deflFace.position.z=26.55;deflFace.scale.x=1.0;eng.add(deflFace);
   var deflRing=new THREE.Mesh(new THREE.TorusGeometry(2.9,0.28,10,44),steel);
-  deflRing.position.z=26.55;deflRing.scale.x=1.18;eng.add(deflRing);
+  deflRing.position.z=26.55;deflRing.scale.x=1.0;eng.add(deflRing);
   var deflHalo=new THREE.Mesh(new THREE.TorusGeometry(3.45,0.11,8,48),saucerGlowMat);
-  deflHalo.position.z=26.7;deflHalo.scale.x=1.18;eng.add(deflHalo);
+  deflHalo.position.z=26.7;deflHalo.scale.x=1.0;eng.add(deflHalo);
   var deflGlow=glowSprite(0x4db8ff,12,0.75);deflGlow.position.set(0,0,28);eng.add(deflGlow);
   engineGlows.push(deflGlow);
   /* deflector glow sprite only (point-light budget) */
@@ -1592,8 +1605,8 @@ var shipGroup=null;
   /* ---- pylons: broad flat wings sweeping out/up/back from the
      secondary hull to the nacelles (photos), thick root, thin tip ---- */
   function pylonPrism(side){
-    var rf=[side*3.8,-10.8,-47],rb=[side*3.8,-11.4,-58];
-    var tf=[side*23.5,-2.9,-50],tb=[side*23.5,-2.9,-60.5];
+    var rf=[side*3.8,-9.2,-60],rb=[side*3.8,-9.8,-71];
+    var tf=[side*23.5,-2.2,-63],tb=[side*23.5,-2.2,-74];
     var pts=[rf,rb,tb,tf],half=[0.8,0.8,0.32,0.32],verts=[],idx=[];
     pts.forEach(function(p,i){verts.push(p[0],p[1]+half[i],p[2]);});
     pts.forEach(function(p,i){verts.push(p[0],p[1]-half[i],p[2]);});
@@ -1613,21 +1626,21 @@ var shipGroup=null;
   });
   [-1,1].forEach(function(side){
     pylonPrism(side);
-    var rootFair=sph(1,hullMatPlain,side*4.6,-10.9,-52.5,ship);
+    var rootFair=sph(1,hullMatPlain,side*4.6,-9.3,-65.5,ship);
     rootFair.scale.set(1.7,1.35,4.4);rootFair.rotation.z=side*0.42;
-    var tipFair=sph(1,hullMatPlain,side*23.8,-2.7,-55.2,ship);
+    var tipFair=sph(1,hullMatPlain,side*23.8,-2.0,-68.2,ship);
     tipFair.scale.set(1.9,0.95,4.2);
-    var strip=box(21.6,0.13,0.3,saucerGlowMat,side*13.6,-6.55,-48.4,ship);
-    strip.rotation.z=side*0.42;
-    var strip2=box(21.6,0.26,0.14,hullDark,side*13.6,-7.1,-59.6,ship);
-    strip2.rotation.z=side*0.42;
+    var strip=box(21.6,0.13,0.3,saucerGlowMat,side*13.6,-5.55,-61.6,ship);
+    strip.rotation.z=side*0.36;
+    var strip2=box(21.6,0.26,0.14,hullDark,side*13.6,-6.1,-72.8,ship);
+    strip2.rotation.z=side*0.36;
     for(var pwi=0;pwi<4;pwi++)
-      addWindow(side*(8.5+pwi*4.2),-9.3+pwi*1.85,-53.5-pwi*0.5,side*Math.PI/2,pwi%2===0);
+      addWindow(side*(8.5+pwi*4.2),-8.0+pwi*1.55,-66.5-pwi*0.5,side*Math.PI/2,pwi%2===0);
 
     /* nacelle: long rectangular-section hull, flat dark top, slanted
        front with amber Bussard trapezoid, 4 blue grille panels a side,
        ribbed tapered tail (photos) */
-    var nac=new THREE.Group();nac.position.set(side*24.5,0.7,-57.5);nac.scale.set(0.9,0.92,0.92);ship.add(nac);
+    var nac=new THREE.Group();nac.position.set(side*24.5,0.7,-72);nac.scale.set(0.88,0.92,1.12);ship.add(nac);
     loftHull([
       {z:33,y:0.55,w:1.3,h:2.1},{z:30.5,y:0.45,w:1.92,h:3.02},
       {z:26,y:0.3,w:2.32,h:3.34},{z:18,y:0.15,w:2.44,h:3.2},
@@ -1640,11 +1653,11 @@ var shipGroup=null;
       {z:30.6,y:0.42,w:2.05,h:3.14},{z:27,y:0.3,w:2.3,h:3.32}
     ],hullMatPlain,nac,0.76);
     /* amber Bussard collector: slanted trapezoid, not a ball */
-    var bussMat=new THREE.MeshStandardMaterial({color:0x2a0f06,emissive:0xd63c10,
+    var bussMat=new THREE.MeshStandardMaterial({color:0x2a0f06,emissive:0xe62e0c,
         emissiveIntensity:3.4,roughness:0.32});
     var bussard=greeble(nac,0,0.78,34.05,1.95,3.15,0.4,bussMat,0,-0.34);
     var bussCore=greeble(nac,0,0.85,34.28,1.25,2.25,0.22,
-      new THREE.MeshStandardMaterial({color:0x2a0f06,emissive:0xff7a1e,
+      new THREE.MeshStandardMaterial({color:0x2a0f06,emissive:0xff5a1e,
         emissiveIntensity:3.2,roughness:0.28}),0,-0.34);
     [-0.68,0,0.68].forEach(function(bx){
       greeble(nac,bx,0.8,34.34,0.15,bx===0?3.3:2.9,0.14,hullDark,0,-0.34);
@@ -1700,7 +1713,7 @@ var shipGroup=null;
     dring.rotation.x=Math.PI/2;drone.add(dring);
     sph(0.3,new THREE.MeshBasicMaterial({color:di===1?0xffc93e:0x57e6ff,toneMapped:false}),0,0.42,0.5,drone);
     var dglow=glowSprite(di===1?0xffc93e:0x57e6ff,4.2,0.65);dglow.position.z=-1.7;drone.add(dglow);
-    escortDrones.push({g:drone,ph:di*2.09,r:47+di*3.2,h:8+di*2.4,sp:0.16+di*0.035});
+    escortDrones.push({g:drone,ph:di*2.09,r:44+di*3.2,h:8+di*2.4,sp:0.16+di*0.035});
   });
   var trailTex=canvasTex(256,64,function(ctx,w,h){
     var g=ctx.createLinearGradient(0,0,w,0);
@@ -1716,7 +1729,7 @@ var shipGroup=null;
       var trail=new THREE.Mesh(trailGeo,
         new THREE.MeshBasicMaterial({map:trailTex,transparent:true,opacity:0.32,
           blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}));
-      trail.position.set(side*24.5,1.1,-102);
+      trail.position.set(side*24.5,1.1,-123);
       trail.rotation.z=rot;
       trail.renderOrder=8;ship.add(trail);
     });
@@ -1739,15 +1752,15 @@ var shipGroup=null;
   var underReg=new THREE.Mesh(new THREE.PlaneGeometry(14,2.6),
     new THREE.MeshStandardMaterial({map:regTex,transparent:true,roughness:0.55,metalness:0.3,
       side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:-2}));
-  underReg.position.set(0,-2.3,25.5);underReg.rotation.x=Math.PI/2-0.18;
+  underReg.position.set(0,-2.3,26.5);underReg.rotation.x=Math.PI/2-0.18;
   underReg.renderOrder=6;ship.add(underReg);
   /* docking ports on the rim sides */
   [-1,1].forEach(function(side){
-    var port=cyl(1.05,1.05,0.5,hullDark,side*38.3,1.17,2,ship,24);
+    var port=cyl(1.05,1.05,0.5,hullDark,side*35.8,1.17,2,ship,24);
     port.rotation.z=Math.PI/2;
     var portRing=new THREE.Mesh(new THREE.TorusGeometry(1.05,0.13,8,28),steel);
-    portRing.position.set(side*38.6,1.17,2);portRing.rotation.y=Math.PI/2;ship.add(portRing);
-    sph(0.2,saucerGlowMat,side*38.65,2.5,2,ship);
+    portRing.position.set(side*36.1,1.17,2);portRing.rotation.y=Math.PI/2;ship.add(portRing);
+    sph(0.2,saucerGlowMat,side*36.15,2.5,2,ship);
   });
   for(var fsi=-2;fsi<=2;fsi++){
     var fsa=fsi*0.19,fsp=ellipsePt(fsa,0.955,2.66);
@@ -1767,11 +1780,11 @@ var shipGroup=null;
       greeble(ship,side*3.52,7.75,1.25+bvi*0.65,0.1,0.42,0.34,saucerGlowMat);
   });
   /* neck front plate + ribs */
-  greeble(ship,0,-6.3,-23.4,5.2,5.6,0.45,hullMatPlain,0,0.5);
-  greeble(ship,0,-4.05,-21.15,4.4,0.5,0.3,orangeMark,0,0.5);
+  greeble(ship,0,-6.7,-27.2,5.2,5.6,0.45,hullMatPlain,0,0.5);
+  greeble(ship,0,-4.4,-24.6,4.4,0.5,0.3,orangeMark,0,0.5);
   [-1,1].forEach(function(side){
     for(var nri=0;nri<4;nri++)
-      greeble(ship,side*(4.62-nri*0.2),-3.6-nri*1.85,-21.8-nri*2.7,0.22,1.6,0.55,
+      greeble(ship,side*(4.62-nri*0.2),-3.9-nri*1.7,-24-nri*3.5,0.22,1.6,0.55,
         nri%2?hullDark:hullMid,0,0.5);
   });
   /* engineering hull: frame bands, side panels, vents, registry */
@@ -1812,8 +1825,8 @@ var shipGroup=null;
   }
   /* pylons: leading/trailing edge spars + chord ribs on the top face */
   [-1,1].forEach(function(side){
-    var rf=[side*3.8,-10.0,-47],rb=[side*3.8,-10.6,-58];
-    var tf=[side*23.5,-2.55,-50],tb=[side*23.5,-2.55,-60.5];
+    var rf=[side*3.8,-8.4,-60],rb=[side*3.8,-9.0,-71];
+    var tf=[side*23.5,-1.85,-63],tb=[side*23.5,-1.85,-74];
     function spar(a,b,r,mat){
       var pts=[new THREE.Vector3(a[0],a[1]+0.1,a[2]),
                new THREE.Vector3((a[0]+b[0])/2,(a[1]+b[1])/2+0.22,(a[2]+b[2])/2),
@@ -1832,7 +1845,7 @@ var shipGroup=null;
   /* nacelles: ribbed tail, cap bands, hatches, stripes, RCS, lights */
   [-1,1].forEach(function(side){
     var nd=new THREE.Group();
-    nd.position.set(side*24.5,0.7,-57.5);nd.scale.set(0.9,0.92,0.92);ship.add(nd);
+    nd.position.set(side*24.5,0.7,-72);nd.scale.set(0.88,0.92,1.12);ship.add(nd);
     [[-16,2.5],[-19,2.32],[-22,2.12],[-25,1.92],[-28,1.7],[-31,1.48]].forEach(function(cfg){
       var rib=new THREE.Mesh(new THREE.TorusGeometry(cfg[1],0.13,8,30),hullDark);
       rib.position.set(0,0.02,cfg[0]);rib.scale.set(0.84,1,1);nd.add(rib);
@@ -2122,14 +2135,14 @@ sph(0.34,steel,2.95,3.55,0,robotArm);
   });
   var map=new THREE.Mesh(new THREE.PlaneGeometry(11,3.6),
     new THREE.MeshStandardMaterial({map:mapTex,emissive:0xffffff,emissiveMap:mapTex,emissiveIntensity:0.85,roughness:0.5}));
-  map.position.set(0,2.35,-26.1);tower.add(map);
-  box(11.3,3.9,0.16,frameMat,0,2.35,-26.28,tower);
+  map.position.set(0,2.35,-27.6);tower.add(map);
+  box(11.3,3.9,0.16,frameMat,0,2.35,-27.78,tower);
 })();
-var shelfLow=bookshelf(tower,-24.5,0,-13.5,0.85);shelfLow.scale.setScalar(0.55);
+var shelfLow=bookshelf(tower,-23,0,-12.5,0.85);shelfLow.scale.setScalar(0.55);
 plant(tower,27.5,0,-9,0.85).scale.setScalar(0.85);
 plant(tower,-28.5,0,-4,0.8).scale.setScalar(0.8);
-var sofa1=sofa(tower,-15.5,0,-23,0.5,0x3e6b7d);sofa1.scale.setScalar(0.82);
-var sofa2=sofa(tower,15.5,0,-23,-0.5,0x8a3a4e);sofa2.scale.setScalar(0.82);
+var sofa1=sofa(tower,-15.5,0,-24,0.5,0x3e6b7d);sofa1.scale.setScalar(0.82);
+var sofa2=sofa(tower,15.5,0,-24,-0.5,0x8a3a4e);sofa2.scale.setScalar(0.82);
 box(3.2,0.2,1.6,std(0x8a6844,0.7),0,0.75,-23.4,tower);
 box(0.16,0.7,1.3,frameMat,-1.4,0.38,-23.4,tower);
 box(0.16,0.7,1.3,frameMat,1.4,0.38,-23.4,tower);
@@ -2137,7 +2150,7 @@ cyl(0.3,0.23,0.45,std(0xffffff,0.6),-0.8,1.08,-23.4,tower,14);
 sph(0.27,std(0xe8762a,0.7),0.5,1.1,-23.35,tower);
 /* bar on the lower ring, starboard side */
 (function(){
-  var g=new THREE.Group();g.position.set(25.5,0,-16.5);g.rotation.y=-0.8;g.scale.setScalar(0.78);tower.add(g);
+  var g=new THREE.Group();g.position.set(24,0,-15.5);g.rotation.y=-0.8;g.scale.setScalar(0.78);tower.add(g);
   box(3.6,2.1,1.5,darkSteel,0,1.05,0,g);
   box(3.9,0.22,1.75,std(0x8a6844,0.6),0,2.2,0,g);
   box(3.6,0.16,0.5,std(0x8a6844,0.6),0,4.35,-0.45,g);
@@ -2154,7 +2167,7 @@ sph(0.27,std(0xe8762a,0.7),0.5,1.1,-23.35,tower);
 /* christmas tree on the lower ring, port side */
 var treeBulbs=[];
 (function(){
-  var g=new THREE.Group();g.position.set(-25.5,0,-16.5);g.scale.setScalar(0.68);tower.add(g);
+  var g=new THREE.Group();g.position.set(-24,0,-15.5);g.scale.setScalar(0.68);tower.add(g);
   cyl(0.42,0.55,0.9,std(0x7a4a2e,0.9),0,0.45,0,g,12);
   [[2.15,2.5,1.95],[1.72,2.25,3.55],[1.28,2.0,5.0]].forEach(function(t){
     var cone=new THREE.Mesh(new THREE.ConeGeometry(t[0],t[1],22),std(0x2f7d44,0.9));
@@ -2198,14 +2211,14 @@ monitor(tower,0,2.2,-24.2,0,'Apex 死区研究','#ffc93e',1.05);
   FLOOR_Y.forEach(function(fy,fi){
     for(var i=0;i<5;i++){
       var a=Math.PI+(i-2)*0.42;
-      var px=Math.sin(a)*tierR[fi]*1.05,pz=Math.cos(a)*tierR[fi]*0.88+(fi?0.5:1);
+      var px=Math.sin(a)*tierR[fi]*1.02,pz=Math.cos(a)*tierR[fi]*0.98+(fi?0.5:1);
       var tex=screenTexture(titles[fi][i],accents[fi]);
       var scr=new THREE.Mesh(new THREE.PlaneGeometry(3.3,2.0),
         new THREE.MeshStandardMaterial({map:tex,emissive:0xffffff,emissiveMap:tex,
           emissiveIntensity:0.8,roughness:0.45,transparent:true,opacity:0.94}));
       scr.position.set(px,fy+2.35,pz);scr.rotation.y=a+Math.PI;tower.add(scr);
       var frame=box(3.46,2.16,0.1,frameMat,
-        Math.sin(a)*(tierR[fi]+0.09)*1.05,fy+2.35,Math.cos(a)*(tierR[fi]+0.09)*0.88+(fi?0.5:1),tower);
+        Math.sin(a)*(tierR[fi]+0.09)*1.02,fy+2.35,Math.cos(a)*(tierR[fi]+0.09)*0.98+(fi?0.5:1),tower);
       frame.rotation.y=a+Math.PI;
     }
   });
@@ -2240,8 +2253,8 @@ CREW.forEach(function(c){
   consoleBox.rotation.y=a;
   sph(0.3,new THREE.MeshStandardMaterial({color:0x0b1626,emissive:accentHex,
     emissiveIntensity:1.8,roughness:0.35}),conP[0],hy+1.38,conP[1],tower);
-  var chairP=P(rHome-1.85,-(deskW/2+0.62));
-  chair(tower,chairP[0],hy,chairP[1],a+Math.PI*0.82,accentHex);
+  var chairP=P(rHome+0.3,0);
+  chair(tower,chairP[0],hy,chairP[1],a+Math.PI,accentHex);
   var plate=textSprite(c.face+' '+c.name,2.6,accent);
   plate.userData.hFrac=0.027;
   var plateP=P(rHome-1.5,0);
@@ -2254,17 +2267,15 @@ var station=new THREE.Group();scene.add(station);
 station.add(tower);
 
 
-/* ================= mature anime-girl standees =================
-   Character sprites cropped from the approved mature design sheet
-   (GPT calm / Claude gentle scholarly / Gemini playful wink /
-   Grok mischievous grin / DeepSeek cheerful wave / Muse confident
-   thumbs-up, plus the nine shipmates in the same style). Each
-   standee billboards toward the camera over a hologram base disc;
-   app tile, unread badge, name tag, bubble and selection ring stay.
-   Alive, not static: every girl floats/bobs, sways and tilts on her
-   own rhythm, breathes (scale), blinks (quick squash), her hair and
-   baked-in wing tips flutter via vertex bend, sparkles drift up
-   around her, and she does a happy bounce when tapped or dispatched. */
+/* ================= mature anime-girl 3D crew =================
+   Every colleague is a true 3D modelled girl (see buildGirl below),
+   matched to the approved mature design sheet: hair colour/style,
+   uniform colours, ears / wings / tail / signature accessory.
+   App tile, unread badge, name tag, bubble and selection ring stay.
+   Alive, not static: walk cycle with arm swing and leg stride,
+   turning to face her movement direction, seated typing at her
+   workstation, idle sway, breathing, blinking, hair and wing
+   flutter, drifting sparkles, happy bounce when tapped/dispatched. */
 var critters=[],hitProxies=[];
 /* per-character motion personality: bob/sway in world units,
    freq in rad/s, tilt in rad. Calm girls drift, lively girls bounce. */
@@ -2285,7 +2296,6 @@ var PERSONALITY={
   capcut:{bob:0.40,freq:2.8,sway:0.18,tilt:0.06,breath:2.2,flutter:6.8},
   deepseek:{bob:0.20,freq:1.55,sway:0.12,tilt:0.038,breath:1.5,flutter:4.6}
 };
-var standeeGeo=new THREE.PlaneGeometry(1,1,16,28);
 var sparkleTex=canvasTex(96,96,function(ctx){
   ctx.clearRect(0,0,96,96);
   var g=ctx.createRadialGradient(48,48,2,48,48,46);
@@ -2312,6 +2322,258 @@ var holoRingTex=canvasTex(256,256,function(ctx){
     ctx.beginPath();ctx.arc(128+Math.cos(a)*112,128+Math.sin(a)*112,7,0,7);ctx.fill();
   }
 });
+/* ================= true 3D modelled crew =================
+   Each colleague is a real 3D anime-girl model built from primitives:
+   volumetric head / torso / jointed arms and legs, styled hair,
+   uniform in her colours, face (eyes, brows, blush, mouth), and her
+   signature ears / wings / tail / accessory, matched to the approved
+   design sheet. Shared geometries + few materials per girl keep it
+   smooth on mobile. Poses: walk (arm swing + leg stride, turning to
+   face the movement direction), seated at her workstation typing,
+   idle sway / breathing / blinking, happy bounce when dispatched. */
+var CREW_LOOK={
+  muse:    {hair:0xf4f1ec,hair2:0xd42a20,style:'ponytail',outfit:0xf2f0ea,outfit2:0xc22418,skirt:'pants',eye:0xc23a1e,ears:'none',wings:'smallred',acc:'headset'},
+  owl:     {hair:0x5a4030,hair2:0x8a6a4a,style:'long',outfit:0x27355e,outfit2:0xc9a24d,skirt:'long',eye:0x8a5a20,ears:'owl',wings:'feather',acc:'crescent'},
+  fox:     {hair:0xe86a14,hair2:0xffa040,style:'long',outfit:0x1c2420,outfit2:0x3fae4a,skirt:'short',eye:0x3a7d2a,ears:'fox',wings:'none',tail:'fox',acc:'none'},
+  rabbit:  {hair:0xf6b8cc,hair2:0xf28bb0,style:'twin',outfit:0x3a2a34,outfit2:0xffffff,skirt:'short',eye:0xd44a7a,ears:'bunny',wings:'none',acc:'bow'},
+  frog:    {hair:0x5cb85c,hair2:0x8fd88a,style:'bob',outfit:0xeef4e4,outfit2:0x4a9e4a,skirt:'short',eye:0x2a6d2a,ears:'frog',wings:'fairy',acc:'magnifier'},
+  panda:   {hair:0x24242c,hair2:0x4a4a58,style:'long',outfit:0xe8e8ec,outfit2:0x24242c,skirt:'short',eye:0x2a2a34,ears:'panda',wings:'none',acc:'gamepad'},
+  penguin: {hair:0x2c3a5e,hair2:0x4a5f8f,style:'bob',outfit:0xf4f2ee,outfit2:0x2c3444,skirt:'short',eye:0x2a4a8a,ears:'none',wings:'penguin',acc:'boworange'},
+  bear:    {hair:0xb87a4a,hair2:0xd8a468,style:'long',outfit:0x8f2436,outfit2:0xe8c88a,skirt:'short',eye:0x7a4a1e,ears:'bear',wings:'none',acc:'partyhat'},
+  chatgpt: {hair:0xf2f4f2,hair2:0xd8e4dc,style:'long',outfit:0xf6f8f4,outfit2:0x10a37f,skirt:'long',eye:0x2a7d6a,ears:'horn',wings:'angel',acc:'none'},
+  grok:    {hair:0xe8c88a,hair2:0xf4dcb0,style:'twin',outfit:0x22262d,outfit2:0x9fb4c8,skirt:'short',eye:0x8a6a2a,ears:'none',wings:'bat',acc:'xmark'},
+  gemini:  {hair:0x6a3fd4,hair2:0x9a6ff0,style:'long',outfit:0x3a2a7d,outfit2:0x8fb7ff,skirt:'short',eye:0x6a3fd4,ears:'cat',wings:'fairy',acc:'star'},
+  claude:  {hair:0xe8762a,hair2:0xf49a4d,style:'long',outfit:0x8a6a52,outfit2:0xd97757,skirt:'short',eye:0x9a5a20,ears:'none',wings:'feather',acc:'sunpin'},
+  meta:    {hair:0x7a4ae0,hair2:0xa888f4,style:'long',outfit:0x4a3a9e,outfit2:0x8a7aff,skirt:'short',eye:0x6a4ae0,ears:'none',wings:'fairy',acc:'orbit'},
+  capcut:  {hair:0x1e2229,hair2:0x3a4450,style:'twin',outfit:0x23262b,outfit2:0x2dd4bf,skirt:'short',eye:0x1e8a7d,ears:'none',wings:'none',acc:'scissors'},
+  deepseek:{hair:0x2a7de0,hair2:0x6ab0f4,style:'long',outfit:0x2a5fb8,outfit2:0xffffff,skirt:'short',eye:0x1e5fb8,ears:'none',wings:'whale',tail:'whale',acc:'maidband'}
+};
+var GEO={
+  head:new THREE.SphereGeometry(0.44,20,15),
+  hairCap:new THREE.SphereGeometry(0.485,20,14,0,Math.PI*2,0,2.05),
+  fringe:new THREE.SphereGeometry(0.46,18,12),
+  torso:new THREE.CylinderGeometry(0.33,0.44,0.98,16),
+  chest:new THREE.SphereGeometry(0.37,16,12),
+  hips:new THREE.SphereGeometry(0.42,16,12),
+  skirtS:new THREE.CylinderGeometry(0.4,0.78,0.62,18,1,true),
+  skirtL:new THREE.CylinderGeometry(0.4,0.86,1.5,18,1,true),
+  upperArm:new THREE.CapsuleGeometry(0.13,0.42,4,10),
+  foreArm:new THREE.CapsuleGeometry(0.105,0.4,4,10),
+  thigh:new THREE.CapsuleGeometry(0.16,0.48,4,10),
+  shin:new THREE.CapsuleGeometry(0.12,0.46,4,10),
+  hand:new THREE.SphereGeometry(0.12,10,8),
+  shoe:new THREE.BoxGeometry(0.2,0.14,0.42),
+  eye:new THREE.SphereGeometry(0.075,10,8),
+  blush:new THREE.SphereGeometry(0.09,10,8),
+  lock:new THREE.CapsuleGeometry(0.13,0.85,4,10),
+  backHair:new THREE.CylinderGeometry(0.34,0.16,1.7,14),
+  twin:new THREE.CapsuleGeometry(0.17,1.15,4,10),
+  ear:new THREE.ConeGeometry(0.16,0.42,10),
+  bunnyEar:new THREE.CapsuleGeometry(0.1,0.55,4,8),
+  roundEar:new THREE.SphereGeometry(0.17,12,10),
+  wing:new THREE.ConeGeometry(0.34,1.55,10),
+  tail:new THREE.CapsuleGeometry(0.2,0.85,4,10),
+  bow:new THREE.ConeGeometry(0.16,0.34,8),
+  star:new THREE.OctahedronGeometry(0.17)
+};
+function matOf(hex,rough,extra){
+  var m=new THREE.MeshStandardMaterial({color:hex,roughness:rough==null?0.62:rough,metalness:0.05});
+  if(extra)for(var k in extra){if(k==='emissive')m.emissive.setHex(extra[k]);else m[k]=extra[k];}
+  return m;
+}
+function part(geo,mat,x,y,z,parent,sx,sy,sz){
+  var m=new THREE.Mesh(geo,mat);
+  m.position.set(x,y,z);
+  if(sx!=null)m.scale.set(sx,sy,sz);
+  parent.add(m);return m;
+}
+function buildGirl(c){
+  var L=CREW_LOOK[c.id]||CREW_LOOK.muse;
+  var skin=matOf(0xf7dcc4,0.55),hairM=matOf(L.hair,0.5),hair2M=matOf(L.hair2,0.5),
+      outM=matOf(L.outfit,0.6),out2M=matOf(L.outfit2,0.55),
+      accentM=new THREE.MeshStandardMaterial({color:0x111111,
+        emissive:c.accentHex||0xffd9a8,emissiveIntensity:1.6,roughness:0.4}),
+      darkM=matOf(0x2a2a32,0.6),whiteM=matOf(0xffffff,0.6);
+  var body=new THREE.Group();
+  var M={body:body,sit:0,yaw:0,wings:[]};
+  /* ---- legs (hip pivot -> thigh -> knee pivot -> shin + shoe) ---- */
+  [-1,1].forEach(function(side){
+    var hip=new THREE.Group();hip.position.set(side*0.2,1.52,0);body.add(hip);
+    var legMat=(L.skirt==='pants')?outM:skin;
+    part(GEO.thigh,legMat,0,-0.36,0,hip);
+    var knee=new THREE.Group();knee.position.set(0,-0.72,0);hip.add(knee);
+    part(GEO.shin,(L.skirt==='pants')?outM:skin,0,-0.34,0,knee);
+    if(L.skirt!=='pants')part(GEO.shin,whiteM,0,-0.52,0,knee,1.02,0.55,1.02); /* sock */
+    part(GEO.shoe,out2M,0,-0.74,0.09,knee);
+    if(side<0){M.legL=hip;M.shinL=knee;}else{M.legR=hip;M.shinR=knee;}
+  });
+  /* ---- hips, skirt / belt ---- */
+  part(GEO.hips,(L.skirt==='pants')?outM:out2M,0,1.58,0,body,1,0.82,0.92);
+  if(L.skirt==='short')part(GEO.skirtS,outM,0,1.32,0,body,1,1,0.94);
+  if(L.skirt==='long')part(GEO.skirtL,outM,0,0.95,0,body,1,1,0.94);
+  var belt=part(new THREE.TorusGeometry(0.42,0.055,8,24),out2M,0,1.78,0,body);
+  belt.rotation.x=Math.PI/2;belt.scale.set(1,0.92,1);
+  /* ---- torso: uniform jacket, chest, collar, LED trim, bow ---- */
+  var torsoG=new THREE.Group();torsoG.position.y=1.8;body.add(torsoG);M.torso=torsoG;
+  part(GEO.torso,outM,0,0.42,0,torsoG,1,1,0.82);
+  part(GEO.chest,outM,0,0.62,0.1,torsoG,0.95,0.8,0.78);
+  var collar=part(new THREE.TorusGeometry(0.24,0.07,8,20),whiteM,0,0.92,0.02,torsoG);
+  collar.rotation.x=Math.PI/2.25;
+  var led=part(new THREE.TorusGeometry(0.4,0.028,6,24),accentM,0,0.3,0,torsoG);
+  led.rotation.x=Math.PI/2;led.scale.set(1,0.85,1);
+  part(new THREE.BoxGeometry(0.07,0.62,0.04),accentM,0,0.52,0.36,torsoG);
+  [-1,1].forEach(function(side){
+    var b=part(GEO.bow,out2M,side*0.13,0.84,0.34,torsoG);
+    b.rotation.z=side*Math.PI/2;
+  });
+  /* ---- arms (shoulder pivot -> upper arm -> elbow -> forearm + hand) ---- */
+  [-1,1].forEach(function(side){
+    var sh=new THREE.Group();sh.position.set(side*0.44,0.82,0);torsoG.add(sh);
+    part(GEO.upperArm,outM,0,-0.3,0,sh);
+    var el=new THREE.Group();el.position.set(0,-0.6,0);sh.add(el);
+    part(GEO.foreArm,skin,0,-0.27,0,el);
+    part(GEO.hand,skin,0,-0.58,0,el);
+    sh.rotation.z=side*0.14;
+    if(side<0){M.armL=sh;M.foreL=el;}else{M.armR=sh;M.foreR=el;}
+  });
+  /* ---- head + face ---- */
+  var headG=new THREE.Group();headG.position.y=2.98;body.add(headG);M.head=headG;
+  part(GEO.head,skin,0,0.12,0,headG,0.94,1.05,0.9);
+  part(new THREE.CylinderGeometry(0.13,0.15,0.3,10),skin,0,-0.32,0,headG); /* neck */
+  M.eyes=[];
+  [-1,1].forEach(function(side){
+    var eye=part(GEO.eye,matOf(L.eye,0.25,{emissive:L.eye,emissiveIntensity:0.35}),
+      side*0.16,0.14,0.37,headG,0.85,1.5,0.45);
+    M.eyes.push(eye);
+    part(GEO.eye,whiteM,side*0.135,0.22,0.415,headG,0.32,0.42,0.2); /* highlight */
+    var brow=part(new THREE.BoxGeometry(0.15,0.028,0.03),hair2M,side*0.16,0.33,0.385,headG);
+    brow.rotation.z=side*-0.12;
+    part(GEO.blush,matOf(0xf49ab0,0.8,{transparent:true,opacity:0.75}),
+      side*0.27,-0.03,0.32,headG,1,0.62,0.4);
+  });
+  var mouth=part(new THREE.TorusGeometry(0.07,0.018,6,14,Math.PI),
+    matOf(0xb84a5a,0.6),0,-0.1,0.39,headG);
+  mouth.rotation.z=Math.PI;
+  part(GEO.hand,skin,0,0.0,0.42,headG,0.32,0.42,0.32); /* nose */
+  /* ---- hair: cap, fringe, side locks, style ---- */
+  var cap=part(GEO.hairCap,hairM,0,0.2,-0.045,headG,0.98,1.02,0.96);
+  cap.rotation.x=-0.38;
+  part(GEO.fringe,hairM,0,0.42,0.16,headG,0.92,0.55,0.78);
+  [-1,1].forEach(function(side){
+    var lk=part(GEO.lock,hairM,side*0.4,-0.28,0.08,headG);
+    lk.rotation.z=side*0.1;
+  });
+  M.hairSwing=new THREE.Group();M.hairSwing.position.set(0,0.42,-0.3);headG.add(M.hairSwing);
+  if(L.style==='long'){
+    part(GEO.backHair,hairM,0,-0.95,-0.1,M.hairSwing,1.15,1,0.62);
+    part(GEO.backHair,hair2M,0,-1.45,-0.14,M.hairSwing,0.8,0.55,0.5);
+  }else if(L.style==='twin'){
+    [-1,1].forEach(function(side){
+      var tw=part(GEO.twin,hairM,side*0.52,-0.62,-0.12,M.hairSwing);
+      tw.rotation.z=side*0.34;
+      part(GEO.hand,out2M,side*0.34,0.12,-0.05,M.hairSwing,1.15,1.15,1.15);
+    });
+  }else if(L.style==='ponytail'){
+    var pt=part(GEO.twin,hairM,0,-0.55,-0.34,M.hairSwing,1.25,1.3,1.25);
+    pt.rotation.x=0.42;
+    part(GEO.twin,hair2M,0,-1.25,-0.62,M.hairSwing,0.85,0.9,0.85).rotation.x=0.42;
+    part(GEO.hand,out2M,0,0.22,-0.28,headG,1.3,1.3,1.3);
+  }else{ /* bob */
+    part(GEO.backHair,hairM,0,-0.42,-0.16,M.hairSwing,1.25,0.52,0.7);
+  }
+  /* ---- ears / horns ---- */
+  [-1,1].forEach(function(side){
+    if(L.ears==='cat'||L.ears==='fox'||L.ears==='owl'){
+      var e=part(GEO.ear,hairM,side*0.3,0.62,-0.02,headG,L.ears==='fox'?1:0.85,L.ears==='fox'?1.35:1,0.7);
+      e.rotation.z=side*-0.22;
+      part(GEO.ear,matOf(0xf6b8cc,0.7),side*0.3,0.58,0.05,headG,0.5,0.6,0.4).rotation.z=side*-0.22;
+    }else if(L.ears==='bunny'){
+      var be=part(GEO.bunnyEar,whiteM,side*0.2,0.85,-0.02,headG);
+      be.rotation.z=side*-0.16;
+      part(GEO.bunnyEar,matOf(0xf6b8cc,0.7),side*0.2,0.83,0.06,headG,0.55,0.8,0.5).rotation.z=side*-0.16;
+    }else if(L.ears==='bear'||L.ears==='panda'){
+      part(GEO.roundEar,L.ears==='panda'?darkM:hairM,side*0.34,0.52,0,headG);
+      part(GEO.roundEar,whiteM,side*0.34,0.52,0.1,headG,0.55,0.55,0.5);
+    }else if(L.ears==='frog'){
+      part(GEO.roundEar,matOf(0x5cb85c,0.6),side*0.22,0.6,0.08,headG,0.9,0.9,0.9);
+      part(GEO.eye,darkM,side*0.22,0.63,0.22,headG,0.8,0.8,0.5);
+    }else if(L.ears==='horn'){
+      var hn=part(GEO.ear,whiteM,side*0.3,0.6,-0.05,headG,0.55,0.9,0.55);
+      hn.rotation.z=side*-0.5;
+    }
+  });
+  /* ---- wings ---- */
+  if(L.wings!=='none'){
+    var wingMat=(L.wings==='bat')?matOf(0x2c2434,0.7)
+      :(L.wings==='smallred')?matOf(0xc22418,0.6)
+      :(L.wings==='penguin')?matOf(0x2c3444,0.65)
+      :(L.wings==='whale')?matOf(0x6ab0f4,0.5,{transparent:true,opacity:0.8})
+      :matOf(L.wings==='angel'?0xffffff:L.hair2,0.5,{transparent:true,opacity:L.wings==='angel'?0.92:0.72});
+    [-1,1].forEach(function(side){
+      var wg=new THREE.Group();wg.position.set(side*0.3,2.45,-0.34);body.add(wg);
+      var w1=part(GEO.wing,wingMat,side*0.42,0.34,0,wg,1,1,0.22);
+      w1.rotation.z=side*-0.95;
+      var w2=part(GEO.wing,wingMat,side*0.36,-0.18,-0.03,wg,0.75,0.72,0.2);
+      w2.rotation.z=side*-1.85;
+      wg.userData.side=side;M.wings.push(wg);
+    });
+  }
+  /* ---- tail ---- */
+  if(L.tail==='fox'){
+    var tl=part(GEO.tail,hairM,0.34,1.05,-0.5,body,1.25,1.15,1.25);
+    tl.rotation.x=0.75;tl.rotation.z=-0.4;M.tail=tl;
+    part(GEO.tail,whiteM,0.62,0.62,-0.86,body,0.8,0.55,0.8).rotation.x=0.75;
+  }else if(L.tail==='whale'){
+    var wt=part(GEO.wing,matOf(0x6ab0f4,0.5,{transparent:true,opacity:0.85}),0,0.85,-0.55,body,1.5,0.85,0.25);
+    wt.rotation.x=2.5;M.tail=wt;
+  }
+  /* ---- signature accessory ---- */
+  if(L.acc==='headset'){
+    var band=part(new THREE.TorusGeometry(0.47,0.045,8,24,Math.PI),out2M,0,0.24,0,headG);
+    [-1,1].forEach(function(side){
+      var cup=part(new THREE.CylinderGeometry(0.15,0.15,0.1,14),out2M,side*0.45,0.16,0,headG);
+      cup.rotation.z=Math.PI/2;
+    });
+  }else if(L.acc==='crescent'){
+    part(new THREE.TorusGeometry(0.13,0.04,8,18,Math.PI*1.45),
+      matOf(0xf4d98a,0.35,{emissive:0xf4d98a,emissiveIntensity:0.7}),0.3,0.52,0.3,headG).rotation.z=0.8;
+  }else if(L.acc==='bow'||L.acc==='boworange'){
+    var bowM=L.acc==='boworange'?matOf(0xf28c28,0.6):out2M;
+    [-1,1].forEach(function(side){
+      var bb=part(GEO.bow,bowM,side*0.14,L.acc==='bow'?0.62:0.8,0.34,headG);
+      bb.rotation.z=side*Math.PI/2;
+    });
+  }else if(L.acc==='partyhat'){
+    part(new THREE.ConeGeometry(0.2,0.5,14),matOf(0xe8a13a,0.55),0.14,0.78,0,headG).rotation.z=-0.18;
+    part(GEO.hand,whiteM,0.1,1.04,0,headG,0.8,0.8,0.8);
+  }else if(L.acc==='star'){
+    part(GEO.star,accentM,0,0.58,0.38,torsoG,1,1,0.45);
+  }else if(L.acc==='xmark'){
+    [-1,1].forEach(function(sd){
+      var bar=part(new THREE.BoxGeometry(0.05,0.42,0.04),whiteM,0,0.55,0.39,torsoG);
+      bar.rotation.z=sd*0.7;
+    });
+  }else if(L.acc==='sunpin'){
+    part(GEO.star,matOf(0xf4b83a,0.4,{emissive:0xf4b83a,emissiveIntensity:0.8}),0.38,0.42,0.3,headG,0.8,0.8,0.4);
+  }else if(L.acc==='orbit'){
+    var orb=part(new THREE.TorusGeometry(0.62,0.025,8,36),accentM,0,0.52,0,headG);
+    orb.rotation.x=Math.PI/2.6;orb.rotation.y=0.4;M.orbit=orb;
+    for(var oi=0;oi<3;oi++){
+      var oa=oi/3*Math.PI*2;
+      part(GEO.hand,accentM,Math.cos(oa)*0.62,0.52+Math.sin(oa)*0.2,Math.sin(oa)*0.34,headG,0.55,0.55,0.55);
+    }
+  }else if(L.acc==='maidband'){
+    var mb=part(new THREE.TorusGeometry(0.44,0.07,8,24,Math.PI),whiteM,0,0.3,0.02,headG);
+    mb.rotation.x=-0.25;
+  }else if(L.acc==='scissors'){
+    [-1,1].forEach(function(sd){
+      var bl=part(new THREE.ConeGeometry(0.045,0.5,8),matOf(0xc8d4dc,0.3),0.42,0.34,0.34,torsoG);
+      bl.rotation.z=Math.PI+sd*0.35;
+    });
+  }
+  body.traverse(function(o){o.castShadow=false;o.receiveShadow=false;});
+  return M;
+}
 function buildCritter(c,idx){
   var g=new THREE.Group();
   g.position.set(c.pos[0],c.pos[1],c.pos[2]);
@@ -2399,63 +2661,18 @@ function buildCritter(c,idx){
     }
   }
 
-  /* ---- mature standee (HD texture on a billboarded plane so the
-     vertex shader can bend hair / wing tips) + hologram base ---- */
-  var STAND_H={muse:3.9,rabbit:3.8,bear:3.8,frog:3.45};
-  var standH=STAND_H[c.id]||3.75;
+  /* ---- true 3D modelled girl (volumetric, jointed, animated) ---- */
   var pers=PERSONALITY[c.id]||{bob:0.3,freq:2,sway:0.15,tilt:0.05,breath:1.8,flutter:5.5};
   var phase=(idx||0)*2.399963; /* golden-angle stagger: no two in sync */
-  var animUniforms={
-    uTime:{value:0},uPhase:{value:phase},
-    uFreq:{value:pers.freq},uSway:{value:0.045},
-    uFlutFreq:{value:pers.flutter},uFlutAmp:{value:0.02},
-    uAccent:{value:new THREE.Color(c.accentHex||0xffd9a8)}
-  };
-  var standMat=new THREE.MeshBasicMaterial({transparent:true,alphaTest:0.04,depthWrite:true,fog:false});
-  standMat.onBeforeCompile=function(shader){
-    for(var k in animUniforms)shader.uniforms[k]=animUniforms[k];
-    shader.vertexShader='uniform float uTime;uniform float uPhase;uniform float uFreq;'+
-      'uniform float uSway;uniform float uFlutFreq;uniform float uFlutAmp;varying vec2 vCrewUv;\n'+
-      shader.vertexShader.replace('#include <begin_vertex>',
-      '#include <begin_vertex>\n'+
-      'vCrewUv=uv;\n'+
-      /* hair / skirt sway: feet anchored, top drifts most */
-      'float bendW=uv.y*uv.y;\n'+
-      'transformed.x+=sin(uTime*uFreq+uPhase+uv.y*2.4)*uSway*bendW;\n'+
-      'transformed.x+=sin(uTime*uFreq*0.53+uPhase*1.7+uv.y*1.4)*uSway*0.6*bendW;\n'+
-      /* wing-tip flutter: upper outer edges flap up/out and back */
-      'float edgeW=smoothstep(0.16,0.5,abs(uv.x-0.5))*smoothstep(0.32,0.72,uv.y)*(1.0-smoothstep(0.9,1.0,uv.y));\n'+
-      'float flap=sin(uTime*uFlutFreq+uPhase*1.7);\n'+
-      'transformed.y+=flap*uFlutAmp*edgeW;\n'+
-      'transformed.x+=sign(uv.x-0.5)*cos(uTime*uFlutFreq+uPhase*1.7)*uFlutAmp*0.8*edgeW;\n');
-    /* uniform micro-glow: two LED stripes + centre seam on the torso,
-       in her accent colour, gently pulsing (alpha-weighted to her body) */
-    shader.fragmentShader='uniform vec3 uAccent;uniform float uTime;uniform float uPhase;varying vec2 vCrewUv;\n'+
-      shader.fragmentShader.replace('#include <map_fragment>',
-      '#include <map_fragment>\n'+
-      'float torsoW=smoothstep(0.30,0.38,vCrewUv.y)*(1.0-smoothstep(0.60,0.68,vCrewUv.y));\n'+
-      'float ledStripe=max(smoothstep(0.014,0.0,abs(vCrewUv.y-0.44)),smoothstep(0.014,0.0,abs(vCrewUv.y-0.53)));\n'+
-      'float ledSeam=smoothstep(0.009,0.0,abs(vCrewUv.x-0.5))*torsoW;\n'+
-      'float ledPulse=0.72+0.28*sin(uTime*2.4+uPhase);\n'+
-      'diffuseColor.rgb+=uAccent*(ledStripe*torsoW*0.6+ledSeam*0.4)*ledPulse*diffuseColor.a;\n');
-  };
-  standMat.customProgramCacheKey=function(){return 'crew-standee';};
-  var standee=new THREE.Mesh(standeeGeo,standMat);
-  standee.scale.set(standH*0.45,standH,1);
-  standee.position.y=standH/2;
-  standee.renderOrder=6;
-  standee.frustumCulled=false;
-  g.add(standee);
-  g.userData.sprite=standee;
-  g.userData.anim={uniforms:animUniforms,pers:pers,phase:phase,
-    baseW:standH*0.45,baseH:standH,
+  var model=buildGirl(c);
+  var girlH={muse:1.02,rabbit:0.98,bear:0.98,frog:0.92}[c.id]||0.99;
+  model.body.scale.setScalar(girlH);
+  model.yaw=Math.atan2(-c.pos[0],-c.pos[2]); /* seated facing her desk */
+  model.body.rotation.y=model.yaw;
+  g.add(model.body);
+  g.userData.model=model;
+  g.userData.anim={pers:pers,phase:phase,
     blinkPeriod:3.1+((idx||0)%5)*0.63,blinkOffset:phase*1.31};
-  new THREE.TextureLoader().load('assets/crew-'+c.id+'.webp',function(tex){
-    tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=MAX_ANISO;
-    tex.minFilter=THREE.LinearMipmapLinearFilter;tex.magFilter=THREE.LinearFilter;tex.generateMipmaps=true;
-    standMat.map=tex;standMat.needsUpdate=true;
-    if(tex.image&&tex.image.width)g.userData.anim.baseW=standH*tex.image.width/tex.image.height;
-  });
   /* drifting sparkles around her: visible life even in panorama */
   var sparkMat=new THREE.SpriteMaterial({map:sparkleTex,color:c.accentHex||0xffd9a8,
     transparent:true,opacity:0.6,depthWrite:false,blending:THREE.AdditiveBlending,fog:false});
@@ -2656,14 +2873,14 @@ applyFov();
 /* Panorama fit: Titan layout (saucer x≈±34 at the front, nacelle sterns
    z≈-70 behind, bridge dome y≈12 to engineering hull y≈-18) inside the
    free area between the top bar and the bottom nav, on any aspect. */
-var UI_TOP=64,UI_BOTTOM=72,SHIP_HALF_W=47,SHIP_HALF_H=26,SHIP_CENTRE_Y=-3;
+var UI_TOP=64,UI_BOTTOM=72,SHIP_HALF_W=54,SHIP_HALF_H=25,SHIP_CENTRE_Y=-2.5;
 function defaultRadius(){
   var aspect=innerWidth/innerHeight;
   var tanHalf=Math.tan(camera.fov*Math.PI/360);
   var freeH=Math.max(0.42,(innerHeight-UI_TOP-UI_BOTTOM)/innerHeight);
   var byHeight=SHIP_HALF_H/(tanHalf*freeH);
   /* widest parts (saucer/nacelles) sit behind the target plane, hence -4 */
-  var halfW=aspect>1.1?64:(aspect<0.7?59:SHIP_HALF_W);
+  var halfW=aspect>1.1?76:(aspect<0.7?68:SHIP_HALF_W);
   var byWidth=halfW/(tanHalf*aspect*0.92)-4;
   return Math.max(56,Math.min(340,Math.max(byHeight,byWidth)+24));
 }
@@ -2680,9 +2897,9 @@ function defaultTy(){
 function panoTheta(){return innerWidth/innerHeight>1.1?0.8:0.52;}
 function panoPhi(){return innerWidth/innerHeight>1.1?1.26:1.18;}
 function defaultTx(){return innerWidth/innerHeight<0.7?-2.5:0;}
-var camTarget={theta:panoTheta(),phi:panoPhi(),radius:defaultRadius(),tx:defaultTx(),ty:defaultTy(),tz:-27};
-var cam={theta:panoTheta()-0.08,phi:panoPhi()+0.06,radius:defaultRadius()*1.03,tx:defaultTx(),ty:defaultTy(),tz:-27};
-if(reducedMotion){cam={theta:camTarget.theta,phi:camTarget.phi,radius:camTarget.radius,tx:defaultTx(),ty:defaultTy(),tz:-27};}
+var camTarget={theta:panoTheta(),phi:panoPhi(),radius:defaultRadius(),tx:defaultTx(),ty:defaultTy(),tz:-36};
+var cam={theta:panoTheta()-0.08,phi:panoPhi()+0.06,radius:defaultRadius()*1.03,tx:defaultTx(),ty:defaultTy(),tz:-36};
+if(reducedMotion){cam={theta:camTarget.theta,phi:camTarget.phi,radius:camTarget.radius,tx:defaultTx(),ty:defaultTy(),tz:-36};}
 var lastInteract=performance.now();
 function clampCam(){
   camTarget.phi=Math.max(0.32,Math.min(1.72,camTarget.phi));
@@ -2760,7 +2977,7 @@ addEventListener('keydown',function(e){
   var portrait=innerWidth/innerHeight<0.7;
   var fit=e.key==='2'?(portrait?1.62:1.08):(e.key==='3'?(portrait?1.3:0.98):(portrait?0.74:0.82));
   camTarget={theta:presets[e.key][0],phi:presets[e.key][1],
-    radius:defaultRadius()*fit,tx:0,ty:e.key==='4'?-4:defaultTy(),tz:-27};
+    radius:defaultRadius()*fit,tx:0,ty:e.key==='4'?-4:defaultTy(),tz:-36};
   clampCam();
 });
 container.addEventListener('wheel',function(e){
@@ -2810,10 +3027,10 @@ var FPV_PADS={
 })();
 function fpvValid(x,z,floor){
   if(floor==='upper'){
-    var ux=x/17.6,uz=(z-0.5)/15.2;
+    var ux=x/17.4,uz=(z-0.5)/17.0;
     return ux*ux+uz*uz<=1;
   }
-  var ox=x/32.2,oz=(z-1)/26.8,ix=x/20.4,iz=(z-0.5)/17.4;
+  var ox=x/31.5,oz=(z-1)/29.5,ix=x/19.6,iz=(z-0.5)/18.6;
   return ox*ox+oz*oz<=1&&ix*ix+iz*iz>=1;
 }
 var fpvHintTimer=null;
@@ -2978,7 +3195,7 @@ function focusFloor(act){
   updateLabelVisibility();
   if(window.__hideCard)window.__hideCard();
   var mob=innerWidth<640;
-  if(act==='all'){camTarget={theta:panoTheta(),phi:panoPhi(),radius:defaultRadius(),tx:defaultTx(),ty:defaultTy(),tz:-27};}
+  if(act==='all'){camTarget={theta:panoTheta(),phi:panoPhi(),radius:defaultRadius(),tx:defaultTx(),ty:defaultTy(),tz:-36};}
   if(act==='upper'){camTarget={theta:0.22,phi:1.1,radius:mob?45:38,tx:0,ty:4.4,tz:2};}
   if(act==='lower'){camTarget={theta:0.22,phi:1.13,radius:mob?62:54,tx:0,ty:2.2,tz:9};}
   clampCam();setFloorOn(act);
@@ -3175,7 +3392,7 @@ function animate(){
             wa=Math.max(-1.32,Math.min(1.32,wa));
             wr=Math.max(wk.rMin,Math.min(wk.rMax,wr));
             wk.x=Math.sin(wa)*wr;wk.z=Math.cos(wa)*wr;
-            wk.moving=Math.min(1,Math.hypot(vx,vz)/1.4);
+            wk.moving=Math.min(1,Math.hypot(vx,vz)/1.4);wk.vx=vx;wk.vz=vz;
             wk.step+=dt*sp*2.6;
             if(Math.abs(vx)>0.25)wk.facing+=(Math.sign(vx)-wk.facing)*Math.min(1,dt*5);
             walkLean=Math.max(-0.09,Math.min(0.09,vx*0.035));
@@ -3210,20 +3427,62 @@ function animate(){
       scaleX*=1-Math.sin(rp*Math.PI*4)*0.04*decay*amp;
       reactTilt=Math.sin(rp*Math.PI*5)*0.09*decay*amp;
     }
-    var standee=g.userData.sprite;
-    standee.scale.set(an.baseW*scaleX*(wk?wk.facing:1),an.baseH*scaleY,1);
-    standee.position.set(swayX,an.baseH*scaleY/2+bob+reactY+walkBob,
-      Math.sin(t*freq*0.47+ph)*0.09*amp);
-    /* billboard toward camera, then tilt around the view axis */
-    g.rotation.y=Math.sin(t*0.9+ph)*0.14*amp;
-    g.getWorldQuaternion(_pq);
-    standee.quaternion.copy(_pq.invert()).multiply(camera.quaternion)
-      .multiply(_qz.setFromAxisAngle(_zAxis,tilt+reactTilt+walkLean));
-    /* shader: hair sway + wing flutter follow the same rhythm */
-    an.uniforms.uTime.value=t;
-    an.uniforms.uSway.value=0.05*live*amp;
-    an.uniforms.uFlutAmp.value=(0.02+0.016*Math.max(0,Math.sin(t*freq+ph))
-      +reactY*0.05)*live*amp;
+    /* ---- 3D model pose: walk swing / seated typing / idle ---- */
+    var md=g.userData.model;
+    if(md){
+      var moving=wk?wk.moving:0;
+      var sitTarget=(wk&&wk.state==='work'&&!reducedMotion)?1:(wk&&wk.state==='work'?1:0);
+      md.sit+=(sitTarget-md.sit)*Math.min(1,dt*4.2);
+      var sit=md.sit;
+      /* face movement direction; at her desk face the monitor;
+         pausing, face outward so the panorama sees her face */
+      var wantYaw=md.yaw;
+      if(moving>0.06&&wk.vx!=null)wantYaw=Math.atan2(wk.vx,wk.vz);
+      else if(wk&&wk.state==='work')wantYaw=Math.atan2(-wk.homeX,-wk.homeZ);
+      else if(wk)wantYaw=Math.atan2(wk.x,wk.z);
+      var dyaw=wantYaw-md.yaw;
+      while(dyaw>Math.PI)dyaw-=Math.PI*2;
+      while(dyaw<-Math.PI)dyaw+=Math.PI*2;
+      md.yaw+=dyaw*Math.min(1,dt*(moving>0.06?7:3.5));
+      md.body.rotation.y=md.yaw+Math.sin(t*0.9+ph)*0.05*amp*(1-sit);
+      md.body.position.set(swayX*0.55,
+        bob*0.32+reactY+walkBob-sit*0.86,
+        Math.sin(t*freq*0.47+ph)*0.05*amp);
+      md.body.rotation.x=sit*0.14+moving*0.09+tilt*0.35;
+      md.body.rotation.z=(tilt+reactTilt)*0.55;
+      var bScale=1+0.02*breath*amp;
+      md.torso.scale.set(bScale,1,bScale);
+      /* legs: stride while walking, folded under the desk while seated */
+      var stride=Math.sin(wk?wk.step:0)*0.62*moving;
+      md.legL.rotation.x=stride*(1-sit)-1.42*sit;
+      md.legR.rotation.x=-stride*(1-sit)-1.42*sit;
+      md.shinL.rotation.x=(Math.max(0,-Math.cos(wk?wk.step:0))*0.75*moving)*(1-sit)+1.38*sit;
+      md.shinR.rotation.x=(Math.max(0,Math.cos(wk?wk.step:0))*0.75*moving)*(1-sit)+1.38*sit;
+      /* arms: counter-swing walking; both forward typing when seated;
+         raised in a happy bounce on dispatch */
+      var reactArm=reactY>0.02?Math.min(1,reactY*3.2):0;
+      var typeL=Math.sin(t*11+ph)*0.09*amp,typeR=Math.sin(t*11+ph+Math.PI)*0.09*amp;
+      md.armL.rotation.x=(-stride*0.8)*(1-sit)+(-0.82+typeL)*sit+Math.sin(t*freq*0.62+ph)*0.06*amp*(1-sit)-reactArm*2.4;
+      md.armR.rotation.x=(stride*0.8)*(1-sit)+(-0.82+typeR)*sit+Math.cos(t*freq*0.58+ph)*0.06*amp*(1-sit)-reactArm*2.4;
+      md.armL.rotation.z=0.14+reactArm*0.5;
+      md.armR.rotation.z=-0.14-reactArm*0.5;
+      md.foreL.rotation.x=(-0.32-moving*0.25)*(1-sit)+(-0.5+typeR*1.6)*sit;
+      md.foreR.rotation.x=(-0.32-moving*0.25)*(1-sit)+(-0.5+typeL*1.6)*sit;
+      /* head, blink, hair and wing life */
+      md.head.rotation.y=Math.sin(t*0.55+ph*1.7)*0.22*amp*(1-sit*0.55);
+      md.head.rotation.z=Math.sin(t*freq*0.78+ph)*pers.tilt*1.4*amp;
+      md.head.rotation.x=sit*0.16+Math.sin(t*freq*0.5+ph)*0.045*amp;
+      md.eyes.forEach(function(e){e.scale.y=1.5*(1-0.88*blink);});
+      if(md.hairSwing){
+        md.hairSwing.rotation.x=(0.05+moving*0.22+Math.sin(t*freq+ph)*0.05)*amp;
+        md.hairSwing.rotation.z=Math.sin(t*freq*0.62+ph*1.3)*0.07*amp*(1+moving);
+      }
+      md.wings.forEach(function(wg){
+        wg.rotation.z=wg.userData.side*(0.1+Math.sin(t*pers.flutter+ph)*0.09*amp+reactArm*0.35);
+      });
+      if(md.tail)md.tail.rotation.y=Math.sin(t*2.2+ph)*0.28*amp;
+      if(md.orbit)md.orbit.rotation.z=t*0.9*amp;
+    }
     /* sparkles rise, drift and twinkle around her */
     if(g.userData.sparkles){
       g.userData.sparkMat.opacity=reducedMotion?0.25:0.62;
