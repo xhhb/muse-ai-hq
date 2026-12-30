@@ -1,0 +1,8 @@
+{
+  "description": "An interactive three-storey industrial-style AI office scene the user can rotate, zoom, and tap animal colleagues to see their status.",
+  "entry": "index.html",
+  "name": "AI 工业风办公室",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "ai-gong-ye-feng-ban-gong-shi"
+}
