@@ -247,7 +247,7 @@
 </style>
 </head>
 <body>
-<div id="scene" aria-label="3D 星舰：按泰坦号真实尺寸比例重调的外形（全长560.5米、宽约270米、高约100米，长宽高≈5.6:2.7:1）——近圆椭圆碟部直径约占全长一半，后缘切角平直、前缘中央有凹槽，实心灰色舰体环带舷窗和 MUSE-01 注册号，舰桥穹顶在碟部顶部中心，长背脊向后延伸到碟部后缘的红色机库门，两侧红色脉冲引擎；碟部下方斜颈连次级舰体，前端亮蓝偏导仪；宽翼支架向外向上托起两台长曲速引擎舱，舱体方形截面、深色平顶，前端斜面红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段带冷却肋；碟部顶部和侧面内嵌透明玻璃，里面两层甲板，上层 7 人下层 8 人，15 位同事均为真3D建模人物（有体积的头/躯干/四肢、发型服装配饰、面部表情），各有工位，行走摆臂迈腿、坐工位打字、转身朝向移动方向；环绕地球超低轨道飞行，可拖动旋转、双指缩放，点同事查看状态；底部第一视角按钮可进入甲板走动，摇杆或 WASD 移动、拖动环视、踩传送光圈在上下层间切换"></div>
+<div id="scene" aria-label="3D 星舰：按泰坦号真实尺寸比例重调的外形（全长560.5米、宽约270米、高约100米，长宽高≈5.6:2.7:1）——近圆椭圆碟部直径约占全长一半，后缘切角平直、前缘中央有凹槽，实心灰色舰体环带舷窗和 MUSE-01 注册号，舰桥穹顶在碟部顶部中心，长背脊向后延伸到碟部后缘的红色机库门，两侧红色脉冲引擎；碟部下方斜颈连次级舰体，前端亮蓝偏导仪；宽翼支架向外向上托起两台长曲速引擎舱，舱体方形截面、深色平顶，前端斜面红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段带冷却肋；碟部顶部和侧面内嵌透明玻璃，里面两层甲板，上层 7 人下层 8 人，15 位同事均为高清动漫立牌（成熟动漫风，各人发型服装、表情姿势各异），各有工位，自由走动、飘动待机，立牌始终面向镜头；环绕地球超低轨道飞行，可拖动旋转、双指缩放，点同事查看状态；底部第一视角按钮可进入甲板走动，摇杆或 WASD 移动、拖动环视、踩传送光圈在上下层间切换"></div>
 <div id="err"></div>
 <div id="fallback"><div class="box">
   <h2>🛸 星舰加载不了</h2>
@@ -298,7 +298,7 @@
 <div id="schedule" role="dialog" aria-label="今日排班">
   <div class="sheet">
     <h2>今日排班</h2>
-    <div class="sub">Gemini 已真接入 API；ChatGPT、Claude、Grok、Meta AI、CapCut、DeepSeek 为模拟演示。按泰坦号真实比例重调（560.5×约270×约100米，长宽高≈5.6:2.7:1，圆盘直径约占全长一半）：近圆碟部后缘切角、前缘凹槽，实心舰体环带舷窗与 MUSE-01，舰桥穹顶居中，长背脊到碟部后缘红色机库门，斜颈下连次级舰体与亮蓝偏导仪，宽翼支架托起双引擎舱（红橙巴萨德、四段蓝格栅、肋纹尾段）。碟部内嵌透明玻璃，内里两层甲板，上层 7 人、下层 8 人，15 位同事升级为真3D建模人物，每人有自己的工位，会摆臂迈腿自由走动、坐下打字再回工位。桌面按 1 全景、2 侧面、3 俯视、4 正面看外形。点底部「第一视角」可站上甲板走动（左下摇杆或 WASD 移动、拖动环视、踩青色光圈换层），再点切回全景。点任意处关闭。</div>
+    <div class="sub">Gemini 已真接入 API；ChatGPT、Claude、Grok、Meta AI、CapCut、DeepSeek 为模拟演示。按泰坦号真实比例重调（560.5×约270×约100米，长宽高≈5.6:2.7:1，圆盘直径约占全长一半）：近圆碟部后缘切角、前缘凹槽，实心舰体环带舷窗与 MUSE-01，舰桥穹顶居中，长背脊到碟部后缘红色机库门，斜颈下连次级舰体与亮蓝偏导仪，宽翼支架托起双引擎舱（红橙巴萨德、四段蓝格栅、肋纹尾段）。碟部内嵌透明玻璃，内里两层甲板，上层 7 人、下层 8 人，15 位同事是高清动漫立牌，每人有自己的工位，会自由走动再回工位，立牌始终面向镜头不穿帮。桌面按 1 全景、2 侧面、3 俯视、4 正面看外形。点底部「第一视角」可站上甲板走动（左下摇杆或 WASD 移动、拖动环视、踩青色光圈换层），再点切回全景。点任意处关闭。</div>
     <div id="shiftList"></div>
     <button class="close" id="schedClose">收到，继续干活</button>
   </div>
@@ -322,10 +322,10 @@ window.addEventListener('error',function(e){
 });
 var reducedMotion=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ================= 同事数据（成熟版拟人少女 · 真3D建模） ================= */
+/* ================= 同事数据（成熟版拟人少女 · 高清动漫立牌） ================= */
 var CREW=[
  {id:'muse',name:'Muse',face:'✨',species:'girl',color:0xf2b25c,belly:0xfdf3e0,pos:[0,2.4,9],floor:'上层甲板',role:'总部指挥官 · 你的个人智能体',status:'指挥中',load:66,tasks:5,real:true,
-  now:'现在：整艘船按泰坦号真实尺寸比例重调了：全长 560.5 米、宽约 270 米、高约 100 米，长宽高≈5.6:2.7:1，注册号换成 MUSE-01——碟部是近圆椭圆、直径约占全长一半，不再是宽瘪盘子，船身修长、双曲速舱细长靠后，后缘切角平直、前缘中央一道凹槽，外圈是实心灰色舰体环，带舷窗、橙色标记、相位炮弧和注册号；舰桥穹顶在碟部顶部中心，一条宽背脊向后延伸到碟部后缘，末端是红色机库门，两侧红色脉冲引擎发光；碟部下方斜颈连着次级舰体，前端是亮蓝偏导仪；宽翼支架向外向上托起两台长引擎舱，方形截面深色平顶，前端斜面是红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段一圈圈冷却肋，还有护航无人机绕碟巡逻、引擎后拖着淡蓝离子尾迹，地球就在舰身下方很近处，超低轨道几乎擦着大气层飞。碟部顶部和侧面内嵌透明玻璃，里面两层甲板：上层 7 人，下层 8 人，15 位同事都升级成了真 3D 建模人物——有体积的头、躯干和四肢，各自的发型、制服配色和配饰，行走时摆臂迈腿并转身朝向移动方向，回到工位会坐下打字。Gemini 已真接入 API，其余六位 AI 同事为模拟演示。'},
+  now:'现在：整艘船按泰坦号真实尺寸比例重调了：全长 560.5 米、宽约 270 米、高约 100 米，长宽高≈5.6:2.7:1，注册号换成 MUSE-01——碟部是近圆椭圆、直径约占全长一半，不再是宽瘪盘子，船身修长、双曲速舱细长靠后，后缘切角平直、前缘中央一道凹槽，外圈是实心灰色舰体环，带舷窗、橙色标记、相位炮弧和注册号；舰桥穹顶在碟部顶部中心，一条宽背脊向后延伸到碟部后缘，末端是红色机库门，两侧红色脉冲引擎发光；碟部下方斜颈连着次级舰体，前端是亮蓝偏导仪；宽翼支架向外向上托起两台长引擎舱，方形截面深色平顶，前端斜面是红橙色巴萨德收集器，侧面四段蓝色曲速格栅，尾段一圈圈冷却肋，还有护航无人机绕碟巡逻、引擎后拖着淡蓝离子尾迹，地球就在舰身下方很近处，超低轨道几乎擦着大气层飞。碟部顶部和侧面内嵌透明玻璃，里面两层甲板：上层 7 人，下层 8 人，15 位同事换回了原来的高清动漫立牌——成熟动漫风，各自的发型、制服、表情和姿势都回来了，会自由走动、飘动待机，再回到各自工位，立牌始终面向镜头，第一视角近看也不穿帮。Gemini 已真接入 API，其余六位 AI 同事为模拟演示。'},
  {id:'owl',name:'夜班猫头鹰',face:'🌙',species:'girl',color:0x9a7b5f,belly:0xe8d9c2,pos:[-14.5,2.4,3],floor:'上层甲板',role:'晨报与汇率哨兵',status:'🌙 值夜班',load:38,tasks:3,
   now:'现在：服务器阵列全开，盯新加坡天气和新币汇率。Boxing Day 阵雨不断，Xiang 宅家正好；明早 08:36 晨报准时从总部发出。'},
  {id:'fox',name:'显卡狐',face:'📈',species:'girl',color:0xe8762a,belly:0xfdf3e0,pos:[14.5,2.4,3],floor:'上层甲板',role:'RTX 价格猎手',status:'👀 盯梢中',load:72,tasks:4,
@@ -427,7 +427,7 @@ document.getElementById('command').addEventListener('click',function(e){
   var btn=document.getElementById('danmakuBtn');
   if(!layer||!btn)return;
   var POOL=[
-    ['✨','Muse','按泰坦真实比例巡航中，长宽高 5.6:2.7:1，3D 同事各就各位','#f5b04c'],
+    ['✨','Muse','按泰坦真实比例巡航中，长宽高 5.6:2.7:1，立牌同事各就各位','#f5b04c'],
     ['🎁','贡品兔','《DEATHLOOP》已入库，明天 10:05 继续蹲 Epic 免费游戏','#ffb7d5'],
     ['📈','显卡狐','盯着 NVIDIA 官网 RTX 5070（S$910），有低价立刻拉警报','#ff9a4d'],
     ['🏠','找房蛙','DT22–DT26 带空调 HDB 巡逻中，离地铁站近的优先','#8fe08a'],
@@ -2267,15 +2267,14 @@ var station=new THREE.Group();scene.add(station);
 station.add(tower);
 
 
-/* ================= mature anime-girl 3D crew =================
-   Every colleague is a true 3D modelled girl (see buildGirl below),
-   matched to the approved mature design sheet: hair colour/style,
-   uniform colours, ears / wings / tail / signature accessory.
-   App tile, unread badge, name tag, bubble and selection ring stay.
-   Alive, not static: walk cycle with arm swing and leg stride,
-   turning to face her movement direction, seated typing at her
-   workstation, idle sway, breathing, blinking, hair and wing
-   flutter, drifting sparkles, happy bounce when tapped/dispatched. */
+/* ================= mature anime-girl standee crew =================
+   Every colleague is her original HD anime standee (assets/crew-<id>.webp,
+   transparent cut-out, mature design, own expression and pose) on a
+   billboard sprite, so she always faces the camera — panorama and
+   first-person alike, never edge-on. App tile, unread badge, name tag,
+   bubble and selection ring stay. Alive, not static: free-roam walking
+   with a hop and lean, idle float/sway/tilt, breathing, drifting
+   sparkles, happy bounce when tapped/dispatched. */
 var critters=[],hitProxies=[];
 /* per-character motion personality: bob/sway in world units,
    freq in rad/s, tilt in rad. Calm girls drift, lively girls bounce. */
@@ -2322,257 +2321,30 @@ var holoRingTex=canvasTex(256,256,function(ctx){
     ctx.beginPath();ctx.arc(128+Math.cos(a)*112,128+Math.sin(a)*112,7,0,7);ctx.fill();
   }
 });
-/* ================= true 3D modelled crew =================
-   Each colleague is a real 3D anime-girl model built from primitives:
-   volumetric head / torso / jointed arms and legs, styled hair,
-   uniform in her colours, face (eyes, brows, blush, mouth), and her
-   signature ears / wings / tail / accessory, matched to the approved
-   design sheet. Shared geometries + few materials per girl keep it
-   smooth on mobile. Poses: walk (arm swing + leg stride, turning to
-   face the movement direction), seated at her workstation typing,
-   idle sway / breathing / blinking, happy bounce when dispatched. */
-var CREW_LOOK={
-  muse:    {hair:0xf4f1ec,hair2:0xd42a20,style:'ponytail',outfit:0xf2f0ea,outfit2:0xc22418,skirt:'pants',eye:0xc23a1e,ears:'none',wings:'smallred',acc:'headset'},
-  owl:     {hair:0x5a4030,hair2:0x8a6a4a,style:'long',outfit:0x27355e,outfit2:0xc9a24d,skirt:'long',eye:0x8a5a20,ears:'owl',wings:'feather',acc:'crescent'},
-  fox:     {hair:0xe86a14,hair2:0xffa040,style:'long',outfit:0x1c2420,outfit2:0x3fae4a,skirt:'short',eye:0x3a7d2a,ears:'fox',wings:'none',tail:'fox',acc:'none'},
-  rabbit:  {hair:0xf6b8cc,hair2:0xf28bb0,style:'twin',outfit:0x3a2a34,outfit2:0xffffff,skirt:'short',eye:0xd44a7a,ears:'bunny',wings:'none',acc:'bow'},
-  frog:    {hair:0x5cb85c,hair2:0x8fd88a,style:'bob',outfit:0xeef4e4,outfit2:0x4a9e4a,skirt:'short',eye:0x2a6d2a,ears:'frog',wings:'fairy',acc:'magnifier'},
-  panda:   {hair:0x24242c,hair2:0x4a4a58,style:'long',outfit:0xe8e8ec,outfit2:0x24242c,skirt:'short',eye:0x2a2a34,ears:'panda',wings:'none',acc:'gamepad'},
-  penguin: {hair:0x2c3a5e,hair2:0x4a5f8f,style:'bob',outfit:0xf4f2ee,outfit2:0x2c3444,skirt:'short',eye:0x2a4a8a,ears:'none',wings:'penguin',acc:'boworange'},
-  bear:    {hair:0xb87a4a,hair2:0xd8a468,style:'long',outfit:0x8f2436,outfit2:0xe8c88a,skirt:'short',eye:0x7a4a1e,ears:'bear',wings:'none',acc:'partyhat'},
-  chatgpt: {hair:0xf2f4f2,hair2:0xd8e4dc,style:'long',outfit:0xf6f8f4,outfit2:0x10a37f,skirt:'long',eye:0x2a7d6a,ears:'horn',wings:'angel',acc:'none'},
-  grok:    {hair:0xe8c88a,hair2:0xf4dcb0,style:'twin',outfit:0x22262d,outfit2:0x9fb4c8,skirt:'short',eye:0x8a6a2a,ears:'none',wings:'bat',acc:'xmark'},
-  gemini:  {hair:0x6a3fd4,hair2:0x9a6ff0,style:'long',outfit:0x3a2a7d,outfit2:0x8fb7ff,skirt:'short',eye:0x6a3fd4,ears:'cat',wings:'fairy',acc:'star'},
-  claude:  {hair:0xe8762a,hair2:0xf49a4d,style:'long',outfit:0x8a6a52,outfit2:0xd97757,skirt:'short',eye:0x9a5a20,ears:'none',wings:'feather',acc:'sunpin'},
-  meta:    {hair:0x7a4ae0,hair2:0xa888f4,style:'long',outfit:0x4a3a9e,outfit2:0x8a7aff,skirt:'short',eye:0x6a4ae0,ears:'none',wings:'fairy',acc:'orbit'},
-  capcut:  {hair:0x1e2229,hair2:0x3a4450,style:'twin',outfit:0x23262b,outfit2:0x2dd4bf,skirt:'short',eye:0x1e8a7d,ears:'none',wings:'none',acc:'scissors'},
-  deepseek:{hair:0x2a7de0,hair2:0x6ab0f4,style:'long',outfit:0x2a5fb8,outfit2:0xffffff,skirt:'short',eye:0x1e5fb8,ears:'none',wings:'whale',tail:'whale',acc:'maidband'}
-};
-var GEO={
-  head:new THREE.SphereGeometry(0.44,20,15),
-  hairCap:new THREE.SphereGeometry(0.485,20,14,0,Math.PI*2,0,2.05),
-  fringe:new THREE.SphereGeometry(0.46,18,12),
-  torso:new THREE.CylinderGeometry(0.33,0.44,0.98,16),
-  chest:new THREE.SphereGeometry(0.37,16,12),
-  hips:new THREE.SphereGeometry(0.42,16,12),
-  skirtS:new THREE.CylinderGeometry(0.4,0.78,0.62,18,1,true),
-  skirtL:new THREE.CylinderGeometry(0.4,0.86,1.5,18,1,true),
-  upperArm:new THREE.CapsuleGeometry(0.13,0.42,4,10),
-  foreArm:new THREE.CapsuleGeometry(0.105,0.4,4,10),
-  thigh:new THREE.CapsuleGeometry(0.16,0.48,4,10),
-  shin:new THREE.CapsuleGeometry(0.12,0.46,4,10),
-  hand:new THREE.SphereGeometry(0.12,10,8),
-  shoe:new THREE.BoxGeometry(0.2,0.14,0.42),
-  eye:new THREE.SphereGeometry(0.075,10,8),
-  blush:new THREE.SphereGeometry(0.09,10,8),
-  lock:new THREE.CapsuleGeometry(0.13,0.85,4,10),
-  backHair:new THREE.CylinderGeometry(0.34,0.16,1.7,14),
-  twin:new THREE.CapsuleGeometry(0.17,1.15,4,10),
-  ear:new THREE.ConeGeometry(0.16,0.42,10),
-  bunnyEar:new THREE.CapsuleGeometry(0.1,0.55,4,8),
-  roundEar:new THREE.SphereGeometry(0.17,12,10),
-  wing:new THREE.ConeGeometry(0.34,1.55,10),
-  tail:new THREE.CapsuleGeometry(0.2,0.85,4,10),
-  bow:new THREE.ConeGeometry(0.16,0.34,8),
-  star:new THREE.OctahedronGeometry(0.17)
-};
-function matOf(hex,rough,extra){
-  var m=new THREE.MeshStandardMaterial({color:hex,roughness:rough==null?0.62:rough,metalness:0.05});
-  if(extra)for(var k in extra){if(k==='emissive')m.emissive.setHex(extra[k]);else m[k]=extra[k];}
-  return m;
-}
-function part(geo,mat,x,y,z,parent,sx,sy,sz){
-  var m=new THREE.Mesh(geo,mat);
-  m.position.set(x,y,z);
-  if(sx!=null)m.scale.set(sx,sy,sz);
-  parent.add(m);return m;
-}
-function buildGirl(c){
-  var L=CREW_LOOK[c.id]||CREW_LOOK.muse;
-  var skin=matOf(0xf7dcc4,0.55),hairM=matOf(L.hair,0.5),hair2M=matOf(L.hair2,0.5),
-      outM=matOf(L.outfit,0.6),out2M=matOf(L.outfit2,0.55),
-      accentM=new THREE.MeshStandardMaterial({color:0x111111,
-        emissive:c.accentHex||0xffd9a8,emissiveIntensity:1.6,roughness:0.4}),
-      darkM=matOf(0x2a2a32,0.6),whiteM=matOf(0xffffff,0.6);
-  var body=new THREE.Group();
-  var M={body:body,sit:0,yaw:0,wings:[]};
-  /* ---- legs (hip pivot -> thigh -> knee pivot -> shin + shoe) ---- */
-  [-1,1].forEach(function(side){
-    var hip=new THREE.Group();hip.position.set(side*0.2,1.52,0);body.add(hip);
-    var legMat=(L.skirt==='pants')?outM:skin;
-    part(GEO.thigh,legMat,0,-0.36,0,hip);
-    var knee=new THREE.Group();knee.position.set(0,-0.72,0);hip.add(knee);
-    part(GEO.shin,(L.skirt==='pants')?outM:skin,0,-0.34,0,knee);
-    if(L.skirt!=='pants')part(GEO.shin,whiteM,0,-0.52,0,knee,1.02,0.55,1.02); /* sock */
-    part(GEO.shoe,out2M,0,-0.74,0.09,knee);
-    if(side<0){M.legL=hip;M.shinL=knee;}else{M.legR=hip;M.shinR=knee;}
+/* ================= HD anime standee (billboard) =================
+   One transparent HD cut-out per colleague as a THREE.Sprite: sprites
+   always face the camera, so the standee reads perfectly from the
+   panorama, from the side, and up close in first-person. Feet anchor
+   at local y=0 (sprite centre 0.5,0); width follows the image aspect
+   once loaded so nobody is stretched. */
+var crewTexLoader=new THREE.TextureLoader();
+function buildStandee(c){
+  var girlH={muse:1.03,rabbit:0.98,bear:0.98,frog:0.94}[c.id]||0.99;
+  var H=3.85*girlH;
+  var st={H:H,aspect:0.5,sit:0};
+  var tex=crewTexLoader.load('assets/crew-'+c.id+'.webp',function(t){
+    if(t.image&&t.image.width)st.aspect=t.image.width/t.image.height;
   });
-  /* ---- hips, skirt / belt ---- */
-  part(GEO.hips,(L.skirt==='pants')?outM:out2M,0,1.58,0,body,1,0.82,0.92);
-  if(L.skirt==='short')part(GEO.skirtS,outM,0,1.32,0,body,1,1,0.94);
-  if(L.skirt==='long')part(GEO.skirtL,outM,0,0.95,0,body,1,1,0.94);
-  var belt=part(new THREE.TorusGeometry(0.42,0.055,8,24),out2M,0,1.78,0,body);
-  belt.rotation.x=Math.PI/2;belt.scale.set(1,0.92,1);
-  /* ---- torso: uniform jacket, chest, collar, LED trim, bow ---- */
-  var torsoG=new THREE.Group();torsoG.position.y=1.8;body.add(torsoG);M.torso=torsoG;
-  part(GEO.torso,outM,0,0.42,0,torsoG,1,1,0.82);
-  part(GEO.chest,outM,0,0.62,0.1,torsoG,0.95,0.8,0.78);
-  var collar=part(new THREE.TorusGeometry(0.24,0.07,8,20),whiteM,0,0.92,0.02,torsoG);
-  collar.rotation.x=Math.PI/2.25;
-  var led=part(new THREE.TorusGeometry(0.4,0.028,6,24),accentM,0,0.3,0,torsoG);
-  led.rotation.x=Math.PI/2;led.scale.set(1,0.85,1);
-  part(new THREE.BoxGeometry(0.07,0.62,0.04),accentM,0,0.52,0.36,torsoG);
-  [-1,1].forEach(function(side){
-    var b=part(GEO.bow,out2M,side*0.13,0.84,0.34,torsoG);
-    b.rotation.z=side*Math.PI/2;
-  });
-  /* ---- arms (shoulder pivot -> upper arm -> elbow -> forearm + hand) ---- */
-  [-1,1].forEach(function(side){
-    var sh=new THREE.Group();sh.position.set(side*0.44,0.82,0);torsoG.add(sh);
-    part(GEO.upperArm,outM,0,-0.3,0,sh);
-    var el=new THREE.Group();el.position.set(0,-0.6,0);sh.add(el);
-    part(GEO.foreArm,skin,0,-0.27,0,el);
-    part(GEO.hand,skin,0,-0.58,0,el);
-    sh.rotation.z=side*0.14;
-    if(side<0){M.armL=sh;M.foreL=el;}else{M.armR=sh;M.foreR=el;}
-  });
-  /* ---- head + face ---- */
-  var headG=new THREE.Group();headG.position.y=2.98;body.add(headG);M.head=headG;
-  part(GEO.head,skin,0,0.12,0,headG,0.94,1.05,0.9);
-  part(new THREE.CylinderGeometry(0.13,0.15,0.3,10),skin,0,-0.32,0,headG); /* neck */
-  M.eyes=[];
-  [-1,1].forEach(function(side){
-    var eye=part(GEO.eye,matOf(L.eye,0.25,{emissive:L.eye,emissiveIntensity:0.35}),
-      side*0.16,0.14,0.37,headG,0.85,1.5,0.45);
-    M.eyes.push(eye);
-    part(GEO.eye,whiteM,side*0.135,0.22,0.415,headG,0.32,0.42,0.2); /* highlight */
-    var brow=part(new THREE.BoxGeometry(0.15,0.028,0.03),hair2M,side*0.16,0.33,0.385,headG);
-    brow.rotation.z=side*-0.12;
-    part(GEO.blush,matOf(0xf49ab0,0.8,{transparent:true,opacity:0.75}),
-      side*0.27,-0.03,0.32,headG,1,0.62,0.4);
-  });
-  var mouth=part(new THREE.TorusGeometry(0.07,0.018,6,14,Math.PI),
-    matOf(0xb84a5a,0.6),0,-0.1,0.39,headG);
-  mouth.rotation.z=Math.PI;
-  part(GEO.hand,skin,0,0.0,0.42,headG,0.32,0.42,0.32); /* nose */
-  /* ---- hair: cap, fringe, side locks, style ---- */
-  var cap=part(GEO.hairCap,hairM,0,0.2,-0.045,headG,0.98,1.02,0.96);
-  cap.rotation.x=-0.38;
-  part(GEO.fringe,hairM,0,0.42,0.16,headG,0.92,0.55,0.78);
-  [-1,1].forEach(function(side){
-    var lk=part(GEO.lock,hairM,side*0.4,-0.28,0.08,headG);
-    lk.rotation.z=side*0.1;
-  });
-  M.hairSwing=new THREE.Group();M.hairSwing.position.set(0,0.42,-0.3);headG.add(M.hairSwing);
-  if(L.style==='long'){
-    part(GEO.backHair,hairM,0,-0.95,-0.1,M.hairSwing,1.15,1,0.62);
-    part(GEO.backHair,hair2M,0,-1.45,-0.14,M.hairSwing,0.8,0.55,0.5);
-  }else if(L.style==='twin'){
-    [-1,1].forEach(function(side){
-      var tw=part(GEO.twin,hairM,side*0.52,-0.62,-0.12,M.hairSwing);
-      tw.rotation.z=side*0.34;
-      part(GEO.hand,out2M,side*0.34,0.12,-0.05,M.hairSwing,1.15,1.15,1.15);
-    });
-  }else if(L.style==='ponytail'){
-    var pt=part(GEO.twin,hairM,0,-0.55,-0.34,M.hairSwing,1.25,1.3,1.25);
-    pt.rotation.x=0.42;
-    part(GEO.twin,hair2M,0,-1.25,-0.62,M.hairSwing,0.85,0.9,0.85).rotation.x=0.42;
-    part(GEO.hand,out2M,0,0.22,-0.28,headG,1.3,1.3,1.3);
-  }else{ /* bob */
-    part(GEO.backHair,hairM,0,-0.42,-0.16,M.hairSwing,1.25,0.52,0.7);
-  }
-  /* ---- ears / horns ---- */
-  [-1,1].forEach(function(side){
-    if(L.ears==='cat'||L.ears==='fox'||L.ears==='owl'){
-      var e=part(GEO.ear,hairM,side*0.3,0.62,-0.02,headG,L.ears==='fox'?1:0.85,L.ears==='fox'?1.35:1,0.7);
-      e.rotation.z=side*-0.22;
-      part(GEO.ear,matOf(0xf6b8cc,0.7),side*0.3,0.58,0.05,headG,0.5,0.6,0.4).rotation.z=side*-0.22;
-    }else if(L.ears==='bunny'){
-      var be=part(GEO.bunnyEar,whiteM,side*0.2,0.85,-0.02,headG);
-      be.rotation.z=side*-0.16;
-      part(GEO.bunnyEar,matOf(0xf6b8cc,0.7),side*0.2,0.83,0.06,headG,0.55,0.8,0.5).rotation.z=side*-0.16;
-    }else if(L.ears==='bear'||L.ears==='panda'){
-      part(GEO.roundEar,L.ears==='panda'?darkM:hairM,side*0.34,0.52,0,headG);
-      part(GEO.roundEar,whiteM,side*0.34,0.52,0.1,headG,0.55,0.55,0.5);
-    }else if(L.ears==='frog'){
-      part(GEO.roundEar,matOf(0x5cb85c,0.6),side*0.22,0.6,0.08,headG,0.9,0.9,0.9);
-      part(GEO.eye,darkM,side*0.22,0.63,0.22,headG,0.8,0.8,0.5);
-    }else if(L.ears==='horn'){
-      var hn=part(GEO.ear,whiteM,side*0.3,0.6,-0.05,headG,0.55,0.9,0.55);
-      hn.rotation.z=side*-0.5;
-    }
-  });
-  /* ---- wings ---- */
-  if(L.wings!=='none'){
-    var wingMat=(L.wings==='bat')?matOf(0x2c2434,0.7)
-      :(L.wings==='smallred')?matOf(0xc22418,0.6)
-      :(L.wings==='penguin')?matOf(0x2c3444,0.65)
-      :(L.wings==='whale')?matOf(0x6ab0f4,0.5,{transparent:true,opacity:0.8})
-      :matOf(L.wings==='angel'?0xffffff:L.hair2,0.5,{transparent:true,opacity:L.wings==='angel'?0.92:0.72});
-    [-1,1].forEach(function(side){
-      var wg=new THREE.Group();wg.position.set(side*0.3,2.45,-0.34);body.add(wg);
-      var w1=part(GEO.wing,wingMat,side*0.42,0.34,0,wg,1,1,0.22);
-      w1.rotation.z=side*-0.95;
-      var w2=part(GEO.wing,wingMat,side*0.36,-0.18,-0.03,wg,0.75,0.72,0.2);
-      w2.rotation.z=side*-1.85;
-      wg.userData.side=side;M.wings.push(wg);
-    });
-  }
-  /* ---- tail ---- */
-  if(L.tail==='fox'){
-    var tl=part(GEO.tail,hairM,0.34,1.05,-0.5,body,1.25,1.15,1.25);
-    tl.rotation.x=0.75;tl.rotation.z=-0.4;M.tail=tl;
-    part(GEO.tail,whiteM,0.62,0.62,-0.86,body,0.8,0.55,0.8).rotation.x=0.75;
-  }else if(L.tail==='whale'){
-    var wt=part(GEO.wing,matOf(0x6ab0f4,0.5,{transparent:true,opacity:0.85}),0,0.85,-0.55,body,1.5,0.85,0.25);
-    wt.rotation.x=2.5;M.tail=wt;
-  }
-  /* ---- signature accessory ---- */
-  if(L.acc==='headset'){
-    var band=part(new THREE.TorusGeometry(0.47,0.045,8,24,Math.PI),out2M,0,0.24,0,headG);
-    [-1,1].forEach(function(side){
-      var cup=part(new THREE.CylinderGeometry(0.15,0.15,0.1,14),out2M,side*0.45,0.16,0,headG);
-      cup.rotation.z=Math.PI/2;
-    });
-  }else if(L.acc==='crescent'){
-    part(new THREE.TorusGeometry(0.13,0.04,8,18,Math.PI*1.45),
-      matOf(0xf4d98a,0.35,{emissive:0xf4d98a,emissiveIntensity:0.7}),0.3,0.52,0.3,headG).rotation.z=0.8;
-  }else if(L.acc==='bow'||L.acc==='boworange'){
-    var bowM=L.acc==='boworange'?matOf(0xf28c28,0.6):out2M;
-    [-1,1].forEach(function(side){
-      var bb=part(GEO.bow,bowM,side*0.14,L.acc==='bow'?0.62:0.8,0.34,headG);
-      bb.rotation.z=side*Math.PI/2;
-    });
-  }else if(L.acc==='partyhat'){
-    part(new THREE.ConeGeometry(0.2,0.5,14),matOf(0xe8a13a,0.55),0.14,0.78,0,headG).rotation.z=-0.18;
-    part(GEO.hand,whiteM,0.1,1.04,0,headG,0.8,0.8,0.8);
-  }else if(L.acc==='star'){
-    part(GEO.star,accentM,0,0.58,0.38,torsoG,1,1,0.45);
-  }else if(L.acc==='xmark'){
-    [-1,1].forEach(function(sd){
-      var bar=part(new THREE.BoxGeometry(0.05,0.42,0.04),whiteM,0,0.55,0.39,torsoG);
-      bar.rotation.z=sd*0.7;
-    });
-  }else if(L.acc==='sunpin'){
-    part(GEO.star,matOf(0xf4b83a,0.4,{emissive:0xf4b83a,emissiveIntensity:0.8}),0.38,0.42,0.3,headG,0.8,0.8,0.4);
-  }else if(L.acc==='orbit'){
-    var orb=part(new THREE.TorusGeometry(0.62,0.025,8,36),accentM,0,0.52,0,headG);
-    orb.rotation.x=Math.PI/2.6;orb.rotation.y=0.4;M.orbit=orb;
-    for(var oi=0;oi<3;oi++){
-      var oa=oi/3*Math.PI*2;
-      part(GEO.hand,accentM,Math.cos(oa)*0.62,0.52+Math.sin(oa)*0.2,Math.sin(oa)*0.34,headG,0.55,0.55,0.55);
-    }
-  }else if(L.acc==='maidband'){
-    var mb=part(new THREE.TorusGeometry(0.44,0.07,8,24,Math.PI),whiteM,0,0.3,0.02,headG);
-    mb.rotation.x=-0.25;
-  }else if(L.acc==='scissors'){
-    [-1,1].forEach(function(sd){
-      var bl=part(new THREE.ConeGeometry(0.045,0.5,8),matOf(0xc8d4dc,0.3),0.42,0.34,0.34,torsoG);
-      bl.rotation.z=Math.PI+sd*0.35;
-    });
-  }
-  body.traverse(function(o){o.castShadow=false;o.receiveShadow=false;});
-  return M;
+  tex.colorSpace=THREE.SRGBColorSpace;
+  tex.anisotropy=MAX_ANISO;
+  var mat=new THREE.SpriteMaterial({map:tex,transparent:true,alphaTest:0.03,depthWrite:false});
+  var sp=new THREE.Sprite(mat);
+  sp.center.set(0.5,0);
+  sp.scale.set(H*st.aspect,H,1);
+  sp.position.y=0.1;
+  sp.renderOrder=5; /* above her app tile, below the front glass */
+  st.sp=sp;st.mat=mat;
+  return st;
 }
 function buildCritter(c,idx){
   var g=new THREE.Group();
@@ -2661,16 +2433,12 @@ function buildCritter(c,idx){
     }
   }
 
-  /* ---- true 3D modelled girl (volumetric, jointed, animated) ---- */
+  /* ---- HD anime standee on a billboard sprite (always faces camera) ---- */
   var pers=PERSONALITY[c.id]||{bob:0.3,freq:2,sway:0.15,tilt:0.05,breath:1.8,flutter:5.5};
   var phase=(idx||0)*2.399963; /* golden-angle stagger: no two in sync */
-  var model=buildGirl(c);
-  var girlH={muse:1.02,rabbit:0.98,bear:0.98,frog:0.92}[c.id]||0.99;
-  model.body.scale.setScalar(girlH);
-  model.yaw=Math.atan2(-c.pos[0],-c.pos[2]); /* seated facing her desk */
-  model.body.rotation.y=model.yaw;
-  g.add(model.body);
-  g.userData.model=model;
+  var standee=buildStandee(c);
+  g.add(standee.sp);
+  g.userData.standee=standee;
   g.userData.anim={pers:pers,phase:phase,
     blinkPeriod:3.1+((idx||0)%5)*0.63,blinkOffset:phase*1.31};
   /* drifting sparkles around her: visible life even in panorama */
@@ -3427,61 +3195,24 @@ function animate(){
       scaleX*=1-Math.sin(rp*Math.PI*4)*0.04*decay*amp;
       reactTilt=Math.sin(rp*Math.PI*5)*0.09*decay*amp;
     }
-    /* ---- 3D model pose: walk swing / seated typing / idle ---- */
-    var md=g.userData.model;
-    if(md){
+    /* ---- standee pose: float, sway, walk hop + lean, work settle ----
+       The sprite billboards itself, so she faces the camera in the
+       panorama and in first-person; motion comes from position,
+       material rotation (tilt) and breathing scale. */
+    var st=g.userData.standee;
+    if(st){
       var moving=wk?wk.moving:0;
-      var sitTarget=(wk&&wk.state==='work'&&!reducedMotion)?1:(wk&&wk.state==='work'?1:0);
-      md.sit+=(sitTarget-md.sit)*Math.min(1,dt*4.2);
-      var sit=md.sit;
-      /* face movement direction; at her desk face the monitor;
-         pausing, face outward so the panorama sees her face */
-      var wantYaw=md.yaw;
-      if(moving>0.06&&wk.vx!=null)wantYaw=Math.atan2(wk.vx,wk.vz);
-      else if(wk&&wk.state==='work')wantYaw=Math.atan2(-wk.homeX,-wk.homeZ);
-      else if(wk)wantYaw=Math.atan2(wk.x,wk.z);
-      var dyaw=wantYaw-md.yaw;
-      while(dyaw>Math.PI)dyaw-=Math.PI*2;
-      while(dyaw<-Math.PI)dyaw+=Math.PI*2;
-      md.yaw+=dyaw*Math.min(1,dt*(moving>0.06?7:3.5));
-      md.body.rotation.y=md.yaw+Math.sin(t*0.9+ph)*0.05*amp*(1-sit);
-      md.body.position.set(swayX*0.55,
-        bob*0.32+reactY+walkBob-sit*0.86,
+      var sitTarget=(wk&&wk.state==='work')?1:0;
+      st.sit+=(sitTarget-st.sit)*Math.min(1,dt*4.2);
+      var sit=st.sit;
+      var typeBob=Math.sin(t*11+ph)*0.022*amp*sit; /* busy-at-desk jiggle */
+      st.sp.position.set(
+        swayX,
+        0.1+bob*0.55+reactY+walkBob-sit*0.12+typeBob,
         Math.sin(t*freq*0.47+ph)*0.05*amp);
-      md.body.rotation.x=sit*0.14+moving*0.09+tilt*0.35;
-      md.body.rotation.z=(tilt+reactTilt)*0.55;
-      var bScale=1+0.02*breath*amp;
-      md.torso.scale.set(bScale,1,bScale);
-      /* legs: stride while walking, folded under the desk while seated */
-      var stride=Math.sin(wk?wk.step:0)*0.62*moving;
-      md.legL.rotation.x=stride*(1-sit)-1.42*sit;
-      md.legR.rotation.x=-stride*(1-sit)-1.42*sit;
-      md.shinL.rotation.x=(Math.max(0,-Math.cos(wk?wk.step:0))*0.75*moving)*(1-sit)+1.38*sit;
-      md.shinR.rotation.x=(Math.max(0,Math.cos(wk?wk.step:0))*0.75*moving)*(1-sit)+1.38*sit;
-      /* arms: counter-swing walking; both forward typing when seated;
-         raised in a happy bounce on dispatch */
-      var reactArm=reactY>0.02?Math.min(1,reactY*3.2):0;
-      var typeL=Math.sin(t*11+ph)*0.09*amp,typeR=Math.sin(t*11+ph+Math.PI)*0.09*amp;
-      md.armL.rotation.x=(-stride*0.8)*(1-sit)+(-0.82+typeL)*sit+Math.sin(t*freq*0.62+ph)*0.06*amp*(1-sit)-reactArm*2.4;
-      md.armR.rotation.x=(stride*0.8)*(1-sit)+(-0.82+typeR)*sit+Math.cos(t*freq*0.58+ph)*0.06*amp*(1-sit)-reactArm*2.4;
-      md.armL.rotation.z=0.14+reactArm*0.5;
-      md.armR.rotation.z=-0.14-reactArm*0.5;
-      md.foreL.rotation.x=(-0.32-moving*0.25)*(1-sit)+(-0.5+typeR*1.6)*sit;
-      md.foreR.rotation.x=(-0.32-moving*0.25)*(1-sit)+(-0.5+typeL*1.6)*sit;
-      /* head, blink, hair and wing life */
-      md.head.rotation.y=Math.sin(t*0.55+ph*1.7)*0.22*amp*(1-sit*0.55);
-      md.head.rotation.z=Math.sin(t*freq*0.78+ph)*pers.tilt*1.4*amp;
-      md.head.rotation.x=sit*0.16+Math.sin(t*freq*0.5+ph)*0.045*amp;
-      md.eyes.forEach(function(e){e.scale.y=1.5*(1-0.88*blink);});
-      if(md.hairSwing){
-        md.hairSwing.rotation.x=(0.05+moving*0.22+Math.sin(t*freq+ph)*0.05)*amp;
-        md.hairSwing.rotation.z=Math.sin(t*freq*0.62+ph*1.3)*0.07*amp*(1+moving);
-      }
-      md.wings.forEach(function(wg){
-        wg.rotation.z=wg.userData.side*(0.1+Math.sin(t*pers.flutter+ph)*0.09*amp+reactArm*0.35);
-      });
-      if(md.tail)md.tail.rotation.y=Math.sin(t*2.2+ph)*0.28*amp;
-      if(md.orbit)md.orbit.rotation.z=t*0.9*amp;
+      st.mat.rotation=tilt+reactTilt+walkLean
+        +Math.sin(wk?wk.step:0)*0.05*moving*amp;
+      st.sp.scale.set(st.H*st.aspect*scaleX,st.H*scaleY,1);
     }
     /* sparkles rise, drift and twinkle around her */
     if(g.userData.sparkles){
